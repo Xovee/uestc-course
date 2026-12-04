@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "course_count": 158,
-  "resource_count": 1255,
+  "resource_count": 1256,
   "categories": [
     "复习资料",
     "历年试题",
@@ -1429,9 +1429,9 @@
     {
       "name": "硕士研究生学位英语",
       "path": "课程目录/硕士研究生学位英语",
-      "resource_count": 34,
+      "resource_count": 35,
       "category_counts": {
-        "复习资料": 0,
+        "复习资料": 1,
         "历年试题": 34,
         "作业": 0,
         "教材": 0
@@ -12760,6 +12760,20 @@
       "file_size": "1.6 MB",
       "updated_at": "",
       "remark": "2022年12月15日"
+    },
+    {
+      "course": "硕士研究生学位英语",
+      "category": "复习资料",
+      "name": "硕士研究生学位英语-学堂在线单元测试题目汇总-含非官方答案",
+      "path": "课程目录/硕士研究生学位英语/复习资料/硕士研究生学位英语-学堂在线单元测试题目汇总-含非官方答案.docx",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%AD%A6%E4%BD%8D%E8%8B%B1%E8%AF%AD/%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99/%E7%A1%95%E5%A3%AB%E7%A0%94%E7%A9%B6%E7%94%9F%E5%AD%A6%E4%BD%8D%E8%8B%B1%E8%AF%AD-%E5%AD%A6%E5%A0%82%E5%9C%A8%E7%BA%BF%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95%E9%A2%98%E7%9B%AE%E6%B1%87%E6%80%BB-%E5%90%AB%E9%9D%9E%E5%AE%98%E6%96%B9%E7%AD%94%E6%A1%88.docx",
+      "is_local": true,
+      "source": "GitHub Issue",
+      "author": "Unknown",
+      "file_type": "Word",
+      "file_size": "42.2 KB",
+      "updated_at": "2026年12月3日",
+      "remark": "Unit 1–8，共 131 题。学期不详，答案仅供参考。由 huachuanchuan 通过 Issue #168 提供。"
     },
     {
       "course": "硕士研究生学位英语",
