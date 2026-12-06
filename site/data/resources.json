@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "course_count": 158,
-  "resource_count": 1256,
+  "resource_count": 1257,
   "categories": [
     "复习资料",
     "历年试题",
@@ -1962,10 +1962,10 @@
     {
       "name": "随机过程与排队论",
       "path": "课程目录/随机过程与排队论",
-      "resource_count": 22,
+      "resource_count": 23,
       "category_counts": {
         "复习资料": 7,
-        "历年试题": 13,
+        "历年试题": 14,
         "作业": 2,
         "教材": 0
       },
@@ -19046,6 +19046,20 @@
       "file_size": "3.25 MB",
       "updated_at": "",
       "remark": "科目：随机过程与排队论；考试形式：一页纸开卷"
+    },
+    {
+      "course": "随机过程与排队论",
+      "category": "历年试题",
+      "name": "2026年-随机过程与排队论-期末考试-无答案-回忆版",
+      "path": "课程目录/随机过程与排队论/历年试题/2026年-随机过程与排队论-期末考试-无答案-回忆版.md",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B%E4%B8%8E%E6%8E%92%E9%98%9F%E8%AE%BA/%E5%8E%86%E5%B9%B4%E8%AF%95%E9%A2%98/2026%E5%B9%B4-%E9%9A%8F%E6%9C%BA%E8%BF%87%E7%A8%8B%E4%B8%8E%E6%8E%92%E9%98%9F%E8%AE%BA-%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95-%E6%97%A0%E7%AD%94%E6%A1%88-%E5%9B%9E%E5%BF%86%E7%89%88.md",
+      "is_local": true,
+      "source": "Local",
+      "author": "",
+      "file_type": "Markdown",
+      "file_size": "4.4 KB",
+      "updated_at": "",
+      "remark": "无答案；回忆版；题目和部分参数不完整。"
     },
     {
       "course": "随机过程与排队论",
