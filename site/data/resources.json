@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "course_count": 158,
-  "resource_count": 1257,
+  "course_count": 160,
+  "resource_count": 1271,
   "categories": [
     "复习资料",
     "历年试题",
@@ -116,10 +116,10 @@
     {
       "name": "中国近现代史纲要",
       "path": "课程目录/中国近现代史纲要",
-      "resource_count": 20,
+      "resource_count": 21,
       "category_counts": {
         "复习资料": 20,
-        "历年试题": 0,
+        "历年试题": 1,
         "作业": 0,
         "教材": 0
       },
@@ -194,9 +194,9 @@
     {
       "name": "信号与系统",
       "path": "课程目录/信号与系统",
-      "resource_count": 11,
+      "resource_count": 12,
       "category_counts": {
-        "复习资料": 3,
+        "复习资料": 4,
         "历年试题": 8,
         "作业": 0,
         "教材": 0
@@ -935,11 +935,11 @@
     {
       "name": "数字电路",
       "path": "课程目录/数字电路",
-      "resource_count": 2,
+      "resource_count": 3,
       "category_counts": {
         "复习资料": 1,
         "历年试题": 1,
-        "作业": 0,
+        "作业": 1,
         "教材": 0
       },
       "github_url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF",
@@ -983,6 +983,19 @@
       },
       "github_url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E6%A6%82%E8%AE%BA",
       "download_url": "https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%95%B0%E5%AD%97%E9%80%BB%E8%BE%91%E6%A6%82%E8%AE%BA"
+    },
+    {
+      "name": "数学分析Ⅱ",
+      "path": "课程目录/数学分析Ⅱ",
+      "resource_count": 2,
+      "category_counts": {
+        "复习资料": 0,
+        "历年试题": 1,
+        "作业": 1,
+        "教材": 0
+      },
+      "github_url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E2%85%A1",
+      "download_url": "https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E2%85%A1"
     },
     {
       "name": "数学实验",
@@ -1624,10 +1637,10 @@
     {
       "name": "编译原理",
       "path": "课程目录/编译原理",
-      "resource_count": 23,
+      "resource_count": 29,
       "category_counts": {
-        "复习资料": 9,
-        "历年试题": 8,
+        "复习资料": 12,
+        "历年试题": 11,
         "作业": 6,
         "教材": 0
       },
@@ -1804,6 +1817,19 @@
       "download_url": "https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C%E7%BC%96%E7%A8%8B"
     },
     {
+      "name": "计算机通信网",
+      "path": "课程目录/计算机通信网",
+      "resource_count": 1,
+      "category_counts": {
+        "复习资料": 0,
+        "历年试题": 1,
+        "作业": 0,
+        "教材": 0
+      },
+      "github_url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E8%AE%A1%E7%AE%97%E6%9C%BA%E9%80%9A%E4%BF%A1%E7%BD%91",
+      "download_url": "https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E8%AE%A1%E7%AE%97%E6%9C%BA%E9%80%9A%E4%BF%A1%E7%BD%91"
+    },
+    {
       "name": "认知心理学",
       "path": "课程目录/认知心理学",
       "resource_count": 1,
@@ -1871,9 +1897,9 @@
     {
       "name": "通信电路与系统",
       "path": "课程目录/通信电路与系统",
-      "resource_count": 1,
+      "resource_count": 2,
       "category_counts": {
-        "复习资料": 0,
+        "复习资料": 1,
         "历年试题": 1,
         "作业": 0,
         "教材": 0
@@ -2014,10 +2040,10 @@
     {
       "name": "马克思主义基本原理概论",
       "path": "课程目录/马克思主义基本原理概论",
-      "resource_count": 19,
+      "resource_count": 20,
       "category_counts": {
         "复习资料": 13,
-        "历年试题": 6,
+        "历年试题": 7,
         "作业": 0,
         "教材": 0
       },
@@ -2794,6 +2820,20 @@
       "remark": ""
     },
     {
+      "course": "中国近现代史纲要",
+      "category": "历年试题",
+      "name": "2026年春-期末考试-无答案-题目概述",
+      "path": "课程目录/中国近现代史纲要/历年试题/2026年春-期末考试-无答案-题目概述.md",
+      "url": "https://bbs.uestc.edu.cn/forum.php?mod=viewthread&tid=2468650&extra=page%3D1",
+      "is_local": true,
+      "source": "河畔",
+      "author": "",
+      "file_type": "Markdown",
+      "file_size": "1.2 KB",
+      "updated_at": "",
+      "remark": "河畔1"
+    },
+    {
       "course": "中国马克思主义与当代",
       "category": "复习资料",
       "name": "2021年秋-期末考试-复习题",
@@ -3156,6 +3196,20 @@
       "file_size": "16.1 MB",
       "updated_at": "2025年6月6日",
       "remark": ""
+    },
+    {
+      "course": "信号与系统",
+      "category": "复习资料",
+      "name": "信号与系统-2025年秋期末试题讲解",
+      "path": "",
+      "url": "https://www.bilibili.com/video/BV1fWLA67EjN/",
+      "is_local": false,
+      "source": "Bilibili",
+      "author": "Unknown",
+      "file_type": "Link",
+      "file_size": "-",
+      "updated_at": "2026年6月29日",
+      "remark": "河畔"
     },
     {
       "course": "信号与系统",
@@ -8492,6 +8546,20 @@
       "remark": "科目：数字逻辑设计及应用；答案：无答案"
     },
     {
+      "course": "数字电路",
+      "category": "作业",
+      "name": "计算机-2026春-文泉",
+      "path": "课程目录/数字电路/作业/计算机-2026春-文泉",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/%E4%BD%9C%E4%B8%9A/%E8%AE%A1%E7%AE%97%E6%9C%BA-2026%E6%98%A5-%E6%96%87%E6%B3%89",
+      "is_local": true,
+      "source": "",
+      "author": "",
+      "file_type": "Folder",
+      "file_size": "5.21 MB",
+      "updated_at": "",
+      "remark": ""
+    },
+    {
       "course": "数字系统实验Ⅱ",
       "category": "复习资料",
       "name": "数字系统实验Ⅱ-电梯项目期末验收回忆",
@@ -9062,6 +9130,34 @@
       "author": "",
       "file_type": "PDF",
       "file_size": "0.3 MB",
+      "updated_at": "",
+      "remark": ""
+    },
+    {
+      "course": "数学分析Ⅱ",
+      "category": "历年试题",
+      "name": "2026年春-期中考试-无答案-A卷",
+      "path": "课程目录/数学分析Ⅱ/历年试题/2026年春-期中考试-无答案-A卷.docx",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E2%85%A1/%E5%8E%86%E5%B9%B4%E8%AF%95%E9%A2%98/2026%E5%B9%B4%E6%98%A5-%E6%9C%9F%E4%B8%AD%E8%80%83%E8%AF%95-%E6%97%A0%E7%AD%94%E6%A1%88-A%E5%8D%B7.docx",
+      "is_local": true,
+      "source": "PR",
+      "author": "",
+      "file_type": "Word、Markdown",
+      "file_size": "34.1 KB、2.5 KB",
+      "updated_at": "",
+      "remark": "考试日期：2026年5月6日；闭卷；格式与实际试卷有区别，但保证题目完全一致；如果 docx 渲染出错，建议查看 md 文档"
+    },
+    {
+      "course": "数学分析Ⅱ",
+      "category": "作业",
+      "name": "平常小测",
+      "path": "课程目录/数学分析Ⅱ/作业/平常小测",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90%E2%85%A1/%E4%BD%9C%E4%B8%9A/%E5%B9%B3%E5%B8%B8%E5%B0%8F%E6%B5%8B",
+      "is_local": true,
+      "source": "",
+      "author": "",
+      "file_type": "Folder",
+      "file_size": "4.25 MB",
       "updated_at": "",
       "remark": ""
     },
@@ -14332,6 +14428,48 @@
     {
       "course": "编译原理",
       "category": "复习资料",
+      "name": "编译原理-复习综合",
+      "path": "课程目录/编译原理/复习资料/编译原理-复习综合.docx",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86-%E5%A4%8D%E4%B9%A0%E7%BB%BC%E5%90%88.docx",
+      "is_local": true,
+      "source": "GitHub Issue",
+      "author": "Unknown",
+      "file_type": "Word",
+      "file_size": "13.28 MB",
+      "updated_at": "2025年2月8日",
+      "remark": "信软学院；综合复习资料，含课程幻灯片截图"
+    },
+    {
+      "course": "编译原理",
+      "category": "复习资料",
+      "name": "编译原理-算法复习",
+      "path": "课程目录/编译原理/复习资料/编译原理-算法复习.pdf",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86-%E7%AE%97%E6%B3%95%E5%A4%8D%E4%B9%A0.pdf",
+      "is_local": true,
+      "source": "GitHub Issue",
+      "author": "Unknown",
+      "file_type": "PDF",
+      "file_size": "136 KB",
+      "updated_at": "2025年2月8日",
+      "remark": "信软学院；算法考点与复习链接汇总"
+    },
+    {
+      "course": "编译原理",
+      "category": "复习资料",
+      "name": "编译原理-练习题-无答案",
+      "path": "课程目录/编译原理/复习资料/编译原理-练习题-无答案.docx",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86-%E7%BB%83%E4%B9%A0%E9%A2%98-%E6%97%A0%E7%AD%94%E6%A1%88.docx",
+      "is_local": true,
+      "source": "GitHub Issue",
+      "author": "Unknown",
+      "file_type": "Word",
+      "file_size": "16 KB",
+      "updated_at": "2025年2月8日",
+      "remark": "信软学院；5 道练习题，无答案"
+    },
+    {
+      "course": "编译原理",
+      "category": "复习资料",
       "name": "编译原理习题参考-含答案",
       "path": "课程目录/编译原理/复习资料/编译原理习题参考-含答案.pptx",
       "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86%E4%B9%A0%E9%A2%98%E5%8F%82%E8%80%83-%E5%90%AB%E7%AD%94%E6%A1%88.pptx",
@@ -14552,6 +14690,48 @@
       "file_size": "2.65 MB",
       "updated_at": "",
       "remark": ""
+    },
+    {
+      "course": "编译原理",
+      "category": "历年试题",
+      "name": "编译原理-2022-2023学年-期末考试-无答案-信软学院-回忆版",
+      "path": "课程目录/编译原理/历年试题/编译原理-2022-2023学年-期末考试-无答案-信软学院-回忆版.pdf",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/%E5%8E%86%E5%B9%B4%E8%AF%95%E9%A2%98/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86-2022-2023%E5%AD%A6%E5%B9%B4-%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95-%E6%97%A0%E7%AD%94%E6%A1%88-%E4%BF%A1%E8%BD%AF%E5%AD%A6%E9%99%A2-%E5%9B%9E%E5%BF%86%E7%89%88.pdf",
+      "is_local": true,
+      "source": "GitHub Issue",
+      "author": "",
+      "file_type": "PDF",
+      "file_size": "390.8 KB",
+      "updated_at": "",
+      "remark": "含学习与备考心得及完整期末回忆题；非官方整理"
+    },
+    {
+      "course": "编译原理",
+      "category": "历年试题",
+      "name": "编译原理-2023年-期末考试-无答案-信软学院-回忆版",
+      "path": "课程目录/编译原理/历年试题/编译原理-2023年-期末考试-无答案-信软学院-回忆版.png",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/%E5%8E%86%E5%B9%B4%E8%AF%95%E9%A2%98/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86-2023%E5%B9%B4-%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95-%E6%97%A0%E7%AD%94%E6%A1%88-%E4%BF%A1%E8%BD%AF%E5%AD%A6%E9%99%A2-%E5%9B%9E%E5%BF%86%E7%89%88.png",
+      "is_local": true,
+      "source": "GitHub Issue",
+      "author": "",
+      "file_type": "图片",
+      "file_size": "83.6 KB",
+      "updated_at": "",
+      "remark": "题目回忆截图；非官方整理"
+    },
+    {
+      "course": "编译原理",
+      "category": "历年试题",
+      "name": "编译原理-2024年-期末考试-无答案-信软学院-回忆版",
+      "path": "课程目录/编译原理/历年试题/编译原理-2024年-期末考试-无答案-信软学院-回忆版",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86/%E5%8E%86%E5%B9%B4%E8%AF%95%E9%A2%98/%E7%BC%96%E8%AF%91%E5%8E%9F%E7%90%86-2024%E5%B9%B4-%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95-%E6%97%A0%E7%AD%94%E6%A1%88-%E4%BF%A1%E8%BD%AF%E5%AD%A6%E9%99%A2-%E5%9B%9E%E5%BF%86%E7%89%88",
+      "is_local": true,
+      "source": "GitHub Issue",
+      "author": "",
+      "file_type": "图片",
+      "file_size": "299.4 KB",
+      "updated_at": "",
+      "remark": "两张题目回忆截图；非官方整理"
     },
     {
       "course": "编译原理",
@@ -17172,6 +17352,20 @@
       "remark": ""
     },
     {
+      "course": "计算机通信网",
+      "category": "历年试题",
+      "name": "2026年春-期末考试-无答案-信通-回忆版",
+      "path": "课程目录/计算机通信网/历年试题/2026年春-期末考试-无答案-信通-回忆版.md",
+      "url": "https://bbs.uestc.edu.cn/forum.php?mod=viewthread&tid=2469632",
+      "is_local": true,
+      "source": "河畔",
+      "author": "",
+      "file_type": "Markdown",
+      "file_size": "1.7 KB",
+      "updated_at": "",
+      "remark": "河畔"
+    },
+    {
       "course": "认知心理学",
       "category": "作业",
       "name": "2018年春-实验报告-有答案",
@@ -17856,6 +18050,20 @@
       "file_size": "241.5 KB",
       "updated_at": "",
       "remark": "科目：通信原理（A卷）；考试形式：一页纸开卷；答案：有"
+    },
+    {
+      "course": "通信电路与系统",
+      "category": "复习资料",
+      "name": "通信电路与系统-一页纸-zxy",
+      "path": "课程目录/通信电路与系统/复习资料/通信电路与系统-一页纸-zxy.pdf",
+      "url": "https://bbs.uestc.edu.cn/forum.php?mod=viewthread&tid=2468252&extra=page%3D1",
+      "is_local": true,
+      "source": "河畔",
+      "author": "Unknown",
+      "file_type": "PDF",
+      "file_size": "33.5 MB",
+      "updated_at": "2026年6月29日",
+      "remark": "河畔"
     },
     {
       "course": "通信电路与系统",
@@ -19438,6 +19646,20 @@
       "file_size": "656 B",
       "updated_at": "",
       "remark": "科目：马克思主义基本原理概论；答案：无"
+    },
+    {
+      "course": "马克思主义基本原理概论",
+      "category": "历年试题",
+      "name": "2026年春-期末考试-无答案-回忆版",
+      "path": "课程目录/马克思主义基本原理概论/历年试题/2026年春-期末考试-无答案-回忆版.md",
+      "url": "https://bbs.uestc.edu.cn/forum.php?mod=viewthread&tid=2468279&extra=page%3D1",
+      "is_local": true,
+      "source": "河畔",
+      "author": "",
+      "file_type": "Markdown",
+      "file_size": "1.6 KB",
+      "updated_at": "",
+      "remark": "河畔"
     },
     {
       "course": "高等数学",
