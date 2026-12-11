@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "course_count": 160,
-  "resource_count": 1271,
+  "resource_count": 1273,
   "categories": [
     "复习资料",
     "历年试题",
@@ -896,10 +896,10 @@
     {
       "name": "数值分析",
       "path": "课程目录/数值分析",
-      "resource_count": 26,
+      "resource_count": 28,
       "category_counts": {
-        "复习资料": 11,
-        "历年试题": 15,
+        "复习资料": 12,
+        "历年试题": 16,
         "作业": 0,
         "教材": 0
       },
@@ -7988,6 +7988,20 @@
     {
       "course": "数值分析",
       "category": "复习资料",
+      "name": "数值分析-2026年秋-课件",
+      "path": "课程目录/数值分析/复习资料/数值分析-2026年秋-课件",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%95%B0%E5%80%BC%E5%88%86%E6%9E%90/%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99/%E6%95%B0%E5%80%BC%E5%88%86%E6%9E%90-2026%E5%B9%B4%E7%A7%8B-%E8%AF%BE%E4%BB%B6",
+      "is_local": true,
+      "source": "PR",
+      "author": "Unknown",
+      "file_type": "文件夹",
+      "file_size": "15.59 MB",
+      "updated_at": "2026年12月1日",
+      "remark": "第1至第8章课件及期末复习总结、要点，共21份PDF。"
+    },
+    {
+      "course": "数值分析",
+      "category": "复习资料",
       "name": "数值分析-习题",
       "path": "课程目录/数值分析/复习资料/数值分析-习题.pdf",
       "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%95%B0%E5%80%BC%E5%88%86%E6%9E%90/%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99/%E6%95%B0%E5%80%BC%E5%88%86%E6%9E%90-%E4%B9%A0%E9%A2%98.pdf",
@@ -8334,6 +8348,20 @@
       "file_size": "54 KB",
       "updated_at": "",
       "remark": "科目：数值分析；考试形式：闭卷；答案：无；回忆版，可能内容有误差。"
+    },
+    {
+      "course": "数值分析",
+      "category": "历年试题",
+      "name": "2026年秋-数值分析-期末考试-无答案-回忆版",
+      "path": "课程目录/数值分析/历年试题/2026年秋-数值分析-期末考试-无答案-回忆版.pdf",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%95%B0%E5%80%BC%E5%88%86%E6%9E%90/%E5%8E%86%E5%B9%B4%E8%AF%95%E9%A2%98/2026%E5%B9%B4%E7%A7%8B-%E6%95%B0%E5%80%BC%E5%88%86%E6%9E%90-%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95-%E6%97%A0%E7%AD%94%E6%A1%88-%E5%9B%9E%E5%BF%86%E7%89%88.pdf",
+      "is_local": true,
+      "source": "PR",
+      "author": "",
+      "file_type": "PDF",
+      "file_size": "111.3 KB",
+      "updated_at": "",
+      "remark": "2026年12月11日研究生期末考试回忆，共7题，无答案。"
     },
     {
       "course": "数字信号处理",
