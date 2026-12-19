@@ -729,6 +729,37 @@ class IngestResourcesTest(unittest.TestCase):
         self.assertEqual(issues[1]["previous_line"], 9)
         self.assertEqual(issues[1]["candidates"], ["试题C.pdf"])
 
+    def test_site_audit_finds_loose_inventory_matches_in_later_tables(self) -> None:
+        folder = self.make_course(
+            "产品开发流程",
+            "作业",
+            "文件名|文件类型|备注\n---|---|---\n暂无试卷|-|暂无资源\n"
+            "[视频](https://example.com)|Link|\n课件|Online Doc|\n"
+            "资料|ZIP|获取文件请访问 https://example.com\n\n"
+            "## 第二组\n\n文件类型|文件名\n---|---\nWord|产品开发流程-2025年春-作业1a\n"
+            "PPT|复习提纲2014\nFolder|GET-2016年春\nXLSX|2023春-实验-计算\n",
+        )
+        renames = {
+            "作业1a.docx": "产品开发流程-2025年春-作业1a.docx",
+            "复习题纲2014.ppt": "复习提纲2014.ppt",
+            "GET-2016春": "GET-2016年春",
+            "实验-计算.xlsx": "2023春-实验-计算.xlsx",
+        }
+        for name in renames:
+            path = folder / name
+            if path.suffix:
+                path.touch()
+            else:
+                path.mkdir()
+        report = ingest.audit_repository(self.repo)
+        self.assertEqual(report["readme_entries_without_files"], [])
+        issues = report["unmatched_site_resources"]
+        self.assertEqual([issue["line"] for issue in issues], [12, 13, 14, 15])
+        self.assertEqual([issue["name"] for issue in issues], [Path(n).stem for n in renames.values()])
+        for old, new in renames.items():
+            (folder / old).rename(folder / new)
+        self.assertEqual(ingest.audit_repository(self.repo)["unmatched_site_resources"], [])
+
     def test_audit_matches_leading_date_prefix_for_non_exam_resources(self) -> None:
         category_dir = self.make_course(
             "金融衍生工具",

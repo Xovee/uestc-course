@@ -88,6 +88,35 @@ class BuildStaticSiteTest(unittest.TestCase):
             site_builder.write_site_index(self.root, output)
         self.assertEqual(output.read_bytes(), b"previous")
 
+    def test_indexes_every_file_table_with_its_own_columns(self) -> None:
+        folder = self.make_review(["复习题|Word"], ["复习题.doc", "回忆版.pdf", "真题.pdf"])
+        with (folder / "README.md").open("a", encoding="utf-8") as stream:
+            stream.write(
+                "\n## 考研\n\n| 来源 | 文件名 | 备注 | 文件类型 |\n|---|---|---|---|\n"
+                "| Issue | 回忆版 | 2024 年 | PDF |\n"
+                "文件名|作者|文件大小|备注\n---|---|---|---\n真题|Alice|1 KB\n"
+                "资源名|作者\n---|---\n在线资料|Bob\n"
+            )
+        index = site_builder.build_site_index(self.root)
+        self.assertEqual(index["resource_count"], 3)
+        self.assertEqual(index["courses"][0]["category_counts"]["复习资料"], 3)
+        rows = {row["name"]: row for row in index["resources"]}
+        self.assertEqual(rows["复习题"]["file_type"], "Word")
+        self.assertEqual(rows["回忆版"]["source"], "Issue")
+        self.assertEqual(rows["回忆版"]["remark"], "2024 年")
+        self.assertTrue(rows["回忆版"]["path"].endswith("/回忆版.pdf"))
+        self.assertEqual(rows["真题"]["author"], "Alice")
+        self.assertEqual(rows["真题"]["remark"], "")
+
+    def test_index_links_to_a_renamed_folder_and_file(self) -> None:
+        folder = self.make_review(["复习提纲2014|PPT", "GET-2016年春|Folder"], ["复习提纲2014.ppt"])
+        (folder / "GET-2016年春").mkdir()
+        rows = site_builder.build_site_index(self.root)["resources"]
+        self.assertEqual({Path(row["path"]).name for row in rows}, {"复习提纲2014.ppt", "GET-2016年春"})
+        for row in rows:
+            self.assertTrue(row["is_local"])
+            self.assertEqual(row["url"], site_builder.github_url(row["path"]))
+
     def test_build_site_index_reads_readme_tables_and_matches_local_files(self) -> None:
         review_dir = self.course_root / "图论" / "复习资料"
         exam_dir = self.course_root / "图论" / "历年试题"

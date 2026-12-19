@@ -30,6 +30,11 @@ else:
     from tools import build_static_site as site_builder
 
 
+split_table_row = site_builder.split_table_row
+normalized_headers = site_builder.normalized_headers
+find_file_table = site_builder.find_file_table
+find_file_tables = site_builder.find_file_tables
+
 COURSE_ROOT_NAME = "课程目录"
 DEFAULT_INCOMING = "_incoming"
 GENERATED_INCOMING_FILE_NAMES = {"plan.json"}
@@ -672,40 +677,6 @@ def resolve_category_alias(repo_root: Path, course: str, category: str) -> str:
     return category
 
 
-def split_table_row(line: str) -> list[str]:
-    line = line.strip()
-    if line.startswith("|"):
-        line = line[1:]
-    if line.endswith("|"):
-        line = line[:-1]
-    return [cell.strip() for cell in line.split("|")]
-
-
-def is_separator_row(line: str) -> bool:
-    cells = split_table_row(line)
-    return bool(cells) and all(re.fullmatch(r":?-{2,}:?", cell.strip()) for cell in cells)
-
-
-def normalized_headers(headers: list[str]) -> list[str]:
-    return [re.sub(r"\s+", "", header) for header in headers]
-
-
-def find_file_table(lines: list[str]) -> tuple[int, int, list[str]] | None:
-    tables = find_file_tables(lines)
-    return tables[0] if tables else None
-
-
-def find_file_tables(lines: list[str]) -> list[tuple[int, int, list[str]]]:
-    tables = []
-    for index in range(len(lines) - 1):
-        if "|" not in lines[index] or not is_separator_row(lines[index + 1]):
-            continue
-        headers = split_table_row(lines[index])
-        if "文件名" in normalized_headers(headers):
-            tables.append((index, index + 1, headers))
-    return tables
-
-
 def count_file_tables(readme_path: Path) -> int:
     if not readme_path.exists():
         return 0
@@ -997,6 +968,7 @@ def is_relative_to(path: Path, parent: Path) -> bool:
 
 def audit_repository(repo_root: Path) -> dict[str, Any]:
     course_root = repo_root / COURSE_ROOT_NAME
+    ambiguous, unmatched = site_match_issues(course_root)
     return {
         "missing_category_readmes": missing_category_readmes(course_root),
         "category_readme_template_mismatches": category_readme_template_mismatches(repo_root),
@@ -1004,7 +976,8 @@ def audit_repository(repo_root: Path) -> dict[str, Any]:
         "empty_resource_directories": empty_resource_directories(course_root),
         "suspicious_duplicate_extensions": suspicious_duplicate_extensions(course_root),
         "duplicate_readme_resource_names": duplicate_readme_resource_names(course_root),
-        "ambiguous_resource_matches": ambiguous_resource_matches(course_root),
+        "ambiguous_resource_matches": ambiguous,
+        "unmatched_site_resources": unmatched,
         "readme_resource_order_issues": readme_resource_order_issues(course_root),
         "readme_entries_without_files": readme_entries_without_files(course_root),
         "files_missing_readme_entries": files_missing_readme_entries(course_root),
@@ -1109,37 +1082,19 @@ def readme_file_rows(readme_path: Path) -> list[dict[str, Any]]:
     except UnicodeDecodeError:
         return []
     rows = []
-    for table_number, table in enumerate(find_file_tables(lines), start=1):
-        header_index, separator_index, headers = table
-        normalized = normalized_headers(headers)
-        try:
-            name_index = normalized.index("文件名")
-        except ValueError:
-            continue
-        index = separator_index + 1
-        while index < len(lines):
-            line = lines[index]
-            if not line.strip() or "|" not in line:
-                break
-            cells = split_table_row(line)
-            if (
-                index + 1 < len(lines)
-                and is_separator_row(lines[index + 1])
-                and "文件名" in normalized_headers(cells)
-            ):
-                break
-            rows.append(
-                {
-                    "path": str(readme_path),
-                    "line": index + 1,
-                    "table": table_number,
-                    "table_start_line": header_index + 1,
-                    "headers": headers,
-                    "cells": cells,
-                    "name": cells[name_index] if len(cells) > name_index else "",
-                }
-            )
-            index += 1
+    for table, start, line, headers, cells in site_builder.iter_file_rows(lines):
+        name_index = normalized_headers(headers).index("文件名")
+        rows.append(
+            {
+                "path": str(readme_path),
+                "line": line,
+                "table": table,
+                "table_start_line": start,
+                "headers": headers,
+                "cells": cells,
+                "name": cells[name_index] if len(cells) > name_index else "",
+            }
+        )
     return rows
 
 
@@ -1268,7 +1223,7 @@ def readme_row_is_online(row: dict[str, Any]) -> bool:
     source = row_cell(row, "来源").casefold()
     remark = row_cell(row, "备注")
     return (
-        file_type in {"在线", "链接", "url"}
+        file_type in {"在线", "链接", "url", "link"}
         or "online" in file_type
         or source in {"在线", "链接", "url"}
         or "online" in source
@@ -1473,17 +1428,22 @@ def resource_key_is_later(current: tuple[int, int | None], previous: tuple[int, 
     return False
 
 
-def ambiguous_resource_matches(course_root: Path) -> list[dict[str, Any]]:
-    results = []
+def site_match_issues(course_root: Path) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    """Check the site's actual matches separately from the looser inventory audit."""
+    ambiguous = []
+    unmatched = []
     for category_dir in category_dirs(course_root):
         if category_dir.name not in site_builder.STANDARD_CATEGORIES:
             continue
         candidates = site_builder.local_resource_candidates(category_dir)
         matched_rows: dict[Path, dict[str, Any]] = {}
         for row in category_readme_rows(category_dir):
-            name, _ = site_builder.extract_markdown_link(row["name"])
-            matches = site_builder.matching_resources(name, row_cell(row, "文件类型"), candidates)
+            name, link = site_builder.extract_markdown_link(row["name"])
+            file_type = row_cell(row, "文件类型")
+            matches = site_builder.matching_resources(name, file_type, candidates)
             if not matches:
+                if name and not link and not readme_row_is_online(row) and not readme_row_is_placeholder(row):
+                    unmatched.append({"path": row["path"], "line": row["line"], "name": name})
                 continue
             issue: dict[str, Any] = {
                 "path": row["path"],
@@ -1499,8 +1459,8 @@ def ambiguous_resource_matches(course_root: Path) -> list[dict[str, Any]]:
                 if previous["name"] == row["name"]:
                     continue
                 issue["previous_line"] = previous["line"]
-            results.append(issue)
-    return results
+            ambiguous.append(issue)
+    return ambiguous, unmatched
 
 
 def readme_entries_without_files(course_root: Path) -> list[dict[str, Any]]:

@@ -6,7 +6,8 @@ from __future__ import annotations
 import argparse
 import json
 import re
-from pathlib import Path, PurePosixPath
+from collections.abc import Iterator
+from pathlib import Path
 from typing import Any
 from urllib.parse import quote
 
@@ -73,29 +74,22 @@ def course_dirs(course_root: Path) -> list[Path]:
 
 def readme_file_rows(readme_path: Path) -> list[dict[str, str]]:
     lines = readme_path.read_text(encoding="utf-8-sig").splitlines()
-    table = find_file_table(lines)
-    if table is None:
-        return []
-    header_index, separator_index, headers = table
-    rows: list[dict[str, str]] = []
-    for line in lines[separator_index + 1 :]:
-        if not line.strip() or "|" not in line:
-            break
-        cells = split_table_row(line)
-        if len(cells) < len(headers):
-            cells.extend([""] * (len(headers) - len(cells)))
-        rows.append({header: cells[index].strip() for index, header in enumerate(headers)})
-    return rows
+    return [
+        {key: cells[i] if i < len(cells) else "" for i, key in enumerate(normalized_headers(headers))}
+        for _, _, _, headers, cells in iter_file_rows(lines)
+    ]
 
 
-def find_file_table(lines: list[str]) -> tuple[int, int, list[str]] | None:
-    for index, line in enumerate(lines[:-1]):
-        headers = split_table_row(line)
-        if not headers or "文件名" not in [header.strip() for header in headers]:
-            continue
-        if is_separator_row(lines[index + 1]):
-            return index, index + 1, [header.strip() for header in headers]
-    return None
+def iter_file_rows(lines: list[str]) -> Iterator[tuple[int, int, int, list[str], list[str]]]:
+    """Yield one-based table, header line and row line plus the original columns."""
+    for number, (header, separator, headers) in enumerate(find_file_tables(lines), 1):
+        for index in range(separator + 1, len(lines)):
+            if "|" not in lines[index]:
+                break
+            # Adjacent tables can use different columns or list online resources.
+            if index + 1 < len(lines) and is_separator_row(lines[index + 1]):
+                break
+            yield number, header + 1, index + 1, headers, split_table_row(lines[index])
 
 
 def split_table_row(line: str) -> list[str]:
@@ -110,6 +104,26 @@ def split_table_row(line: str) -> list[str]:
 def is_separator_row(line: str) -> bool:
     cells = split_table_row(line)
     return bool(cells) and all(re.fullmatch(r":?-{2,}:?", cell.strip()) for cell in cells)
+
+
+def normalized_headers(headers: list[str]) -> list[str]:
+    return [re.sub(r"\s+", "", header) for header in headers]
+
+
+def find_file_table(lines: list[str]) -> tuple[int, int, list[str]] | None:
+    tables = find_file_tables(lines)
+    return tables[0] if tables else None
+
+
+def find_file_tables(lines: list[str]) -> list[tuple[int, int, list[str]]]:
+    tables = []
+    for index in range(len(lines) - 1):
+        if "|" not in lines[index] or not is_separator_row(lines[index + 1]):
+            continue
+        headers = split_table_row(lines[index])
+        if "文件名" in normalized_headers(headers):
+            tables.append((index, index + 1, headers))
+    return tables
 
 
 ResourceCandidates = dict[tuple[str, str], list[Path]]
