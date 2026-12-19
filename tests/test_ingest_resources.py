@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import importlib.util
 import json
 import os
 import sys
@@ -12,13 +11,10 @@ from io import StringIO
 from pathlib import Path
 
 
-ROOT = Path(__file__).resolve().parents[1]
-SCRIPT = ROOT / "tools" / "ingest_resources.py"
-SPEC = importlib.util.spec_from_file_location("ingest_resources", SCRIPT)
-assert SPEC and SPEC.loader
-ingest = importlib.util.module_from_spec(SPEC)
-sys.modules[SPEC.name] = ingest
-SPEC.loader.exec_module(ingest)
+if __name__ == "__main__":
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+
+from tools import ingest_resources as ingest
 
 
 class IngestResourcesTest(unittest.TestCase):
@@ -716,6 +712,22 @@ class IngestResourcesTest(unittest.TestCase):
             Path(item["path"]).name for item in report["suspicious_duplicate_extensions"]
         }
         self.assertEqual(duplicate_extension_paths, {"重复扩展.pdf.pdf"})
+
+    def test_audit_reports_ambiguous_matches_and_different_rows_sharing_one_file(self) -> None:
+        category_dir = self.make_course(
+            "图论",
+            "历年试题",
+            "# 历年试题\n\n文件名|来源 | 文件类型|文件大小|备注\n---|--|------|-------|---\n"
+            "试题-A|PR|Word|1 KB|\n试题A|PR|PDF|1 KB|\n试题_A|PR|PDF|1 KB|\n"
+            "试题B|PR|Word、Markdown|1 KB|\n试题C|PR|PDF|1 KB|\n试题-C|PR|PDF|1 KB|\n",
+        )
+        for name in ("试题-A.doc", "试题A.pdf", "试题B.docx", "试题B.md", "试题C.pdf"):
+            (category_dir / name).touch()
+        issues = ingest.audit_repository(self.repo)["ambiguous_resource_matches"]
+        self.assertEqual([item["line"] for item in issues], [7, 10])
+        self.assertEqual(issues[0]["candidates"], ["试题-A.doc", "试题A.pdf"])
+        self.assertEqual(issues[1]["previous_line"], 9)
+        self.assertEqual(issues[1]["candidates"], ["试题C.pdf"])
 
     def test_audit_matches_leading_date_prefix_for_non_exam_resources(self) -> None:
         category_dir = self.make_course(

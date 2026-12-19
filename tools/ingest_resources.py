@@ -24,6 +24,11 @@ from typing import Any
 from urllib.parse import unquote
 from xml.etree import ElementTree
 
+if __name__ == "__main__" and not __package__:
+    import build_static_site as site_builder
+else:
+    from tools import build_static_site as site_builder
+
 
 COURSE_ROOT_NAME = "课程目录"
 DEFAULT_INCOMING = "_incoming"
@@ -999,6 +1004,7 @@ def audit_repository(repo_root: Path) -> dict[str, Any]:
         "empty_resource_directories": empty_resource_directories(course_root),
         "suspicious_duplicate_extensions": suspicious_duplicate_extensions(course_root),
         "duplicate_readme_resource_names": duplicate_readme_resource_names(course_root),
+        "ambiguous_resource_matches": ambiguous_resource_matches(course_root),
         "readme_resource_order_issues": readme_resource_order_issues(course_root),
         "readme_entries_without_files": readme_entries_without_files(course_root),
         "files_missing_readme_entries": files_missing_readme_entries(course_root),
@@ -1465,6 +1471,36 @@ def resource_key_is_later(current: tuple[int, int | None], previous: tuple[int, 
     if current_term is not None and previous_term is not None:
         return current_term > previous_term
     return False
+
+
+def ambiguous_resource_matches(course_root: Path) -> list[dict[str, Any]]:
+    results = []
+    for category_dir in category_dirs(course_root):
+        if category_dir.name not in site_builder.STANDARD_CATEGORIES:
+            continue
+        candidates = site_builder.local_resource_candidates(category_dir)
+        matched_rows: dict[Path, dict[str, Any]] = {}
+        for row in category_readme_rows(category_dir):
+            name, _ = site_builder.extract_markdown_link(row["name"])
+            matches = site_builder.matching_resources(name, row_cell(row, "文件类型"), candidates)
+            if not matches:
+                continue
+            issue: dict[str, Any] = {
+                "path": row["path"],
+                "line": row["line"],
+                "name": name,
+                "candidates": [path.name for path in matches],
+            }
+            if len(matches) == 1:
+                previous = matched_rows.get(matches[0])
+                if previous is None:
+                    matched_rows[matches[0]] = row
+                    continue
+                if previous["name"] == row["name"]:
+                    continue
+                issue["previous_line"] = previous["line"]
+            results.append(issue)
+    return results
 
 
 def readme_entries_without_files(course_root: Path) -> list[dict[str, Any]]:

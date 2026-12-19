@@ -6,6 +6,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,6 +27,66 @@ class BuildStaticSiteTest(unittest.TestCase):
 
     def tearDown(self) -> None:
         self.temp.cleanup()
+
+    def make_review(self, rows: list[str], files: list[str]) -> Path:
+        folder = self.course_root / "高级计算机结构" / "复习资料"
+        folder.mkdir(parents=True)
+        (folder / "README.md").write_text(
+            "文件名|文件类型\n---|---\n" + "\n".join(rows) + "\n", encoding="utf-8"
+        )
+        for name in files:
+            (folder / name).touch()
+        return folder
+
+    def test_preserves_punctuation_before_normalizing_in_either_directory_order(self) -> None:
+        files = ["高级计算机系统结构-课程总结.doc", "高级计算机系统结构课程总结.ppt"]
+        folder = self.make_review([f"{Path(name).stem}|PPT" for name in files], files)
+        iterdir = Path.iterdir
+        for reverse in (True, False):
+            def ordered(path):
+                if path == folder:
+                    return iter(sorted(iterdir(path), reverse=reverse))
+                return iterdir(path)
+
+            with self.subTest(reverse=reverse), patch.object(Path, "iterdir", ordered):
+                rows = site_builder.build_site_index(self.root)["resources"]
+                self.assertEqual(len(rows), 2)
+                for row in rows:
+                    expected = next(name for name in files if Path(name).stem == row["name"])
+                    self.assertEqual(Path(row["path"]).name, expected)
+                    self.assertEqual(row["url"], site_builder.github_url(row["path"]))
+
+    def test_full_name_and_unique_fallback_and_dotted_folder(self) -> None:
+        folder = self.make_review(
+            ["总结.md|Markdown", "课-程测试|PDF", "实验.1|Folder", "实验|Folder", "！|TXT"],
+            ["总结.md", "总结.docx", "课程测试.pdf", "？.txt"],
+        )
+        (folder / "实验.1").mkdir()
+        rows = site_builder.build_site_index(self.root)["resources"]
+        self.assertEqual({r["name"]: Path(r["path"]).name for r in rows}, {
+            "总结.md": "总结.md", "课-程测试": "课程测试.pdf", "实验.1": "实验.1",
+            "实验": "", "！": "",
+        })
+
+    def test_same_stem_requires_an_unambiguous_format_list(self) -> None:
+        folder = self.make_review(["试卷|Markdown、Word"], ["试卷.docx", "试卷.md"])
+        row = site_builder.build_site_index(self.root)["resources"][0]
+        self.assertTrue(row["path"].endswith("/试卷.md"))
+        candidates = site_builder.local_resource_candidates(folder)
+        for types in ("Word", "Word、PDF", "Word、Word", ""):
+            with self.subTest(types=types):
+                self.assertEqual(len(site_builder.matching_resources("试卷", types, candidates)), 2)
+        (folder / "试卷.doc").touch()
+        with self.assertRaisesRegex(ValueError, "试卷.docx"):
+            site_builder.build_site_index(self.root)
+
+    def test_ambiguous_fallback_preserves_existing_index(self) -> None:
+        self.make_review(["课程_总结|Word"], ["课程-总结.doc", "课程总结.ppt"])
+        output = self.root / "resources.json"
+        output.write_bytes(b"previous")
+        with self.assertRaisesRegex(ValueError, "课程_总结.*课程-总结.doc.*课程总结.ppt"):
+            site_builder.write_site_index(self.root, output)
+        self.assertEqual(output.read_bytes(), b"previous")
 
     def test_build_site_index_reads_readme_tables_and_matches_local_files(self) -> None:
         review_dir = self.course_root / "图论" / "复习资料"

@@ -112,17 +112,47 @@ def is_separator_row(line: str) -> bool:
     return bool(cells) and all(re.fullmatch(r":?-{2,}:?", cell.strip()) for cell in cells)
 
 
-def local_resource_candidates(category_dir: Path) -> dict[str, Path]:
-    candidates: dict[str, Path] = {}
+ResourceCandidates = dict[tuple[str, str], list[Path]]
+
+
+def local_resource_candidates(category_dir: Path) -> ResourceCandidates:
+    candidates: ResourceCandidates = {}
     if not category_dir.exists():
         return candidates
-    for child in category_dir.iterdir():
+    for child in sorted(category_dir.iterdir(), key=lambda path: path.name):
         if child.name.casefold() == "readme.md":
             continue
-        keys = {child.name, child.stem if child.is_file() else child.name}
-        for key in keys:
-            candidates.setdefault(normalized_resource_key(key), child)
+        candidates.setdefault(("name", child.name), []).append(child)
+        keys = {normalized_resource_key(child.name)}
+        if child.is_file():
+            candidates.setdefault(("stem", child.stem), []).append(child)
+            keys.add(normalized_resource_key(child.stem))
+        for key in keys - {""}:
+            candidates.setdefault(("normalized", key), []).append(child)
     return candidates
+
+
+def matching_resources(name: str, file_type: str, candidates: ResourceCandidates) -> list[Path]:
+    """Keep all ties at the best match level so the caller can report ambiguity."""
+    exact = candidates.get(("name", name))
+    if exact:
+        return exact
+    stems = candidates.get(("stem", name))
+    if not stems:
+        return candidates.get(("normalized", normalized_resource_key(name)), [])
+
+    # One row can explicitly list several editions of the same resource.
+    # Honor the first format only when the whole list maps one-to-one.
+    if len(stems) > 1 and "、" in file_type:
+        formats = [part.strip().casefold() for part in file_type.split("、")]
+        aliases = {".doc": "word", ".docx": "word", ".md": "markdown", ".pptx": "ppt"}
+        by_format = {}
+        for path in stems:
+            suffix = path.suffix.casefold()
+            by_format[aliases.get(suffix, suffix.lstrip("."))] = path
+        if len(stems) == len(by_format) == len(formats) and set(formats) == set(by_format):
+            return [by_format[formats[0]]]
+    return stems
 
 
 def resource_from_row(
@@ -131,12 +161,16 @@ def resource_from_row(
     category: str,
     category_dir: Path,
     row: dict[str, str],
-    file_candidates: dict[str, Path],
+    file_candidates: ResourceCandidates,
 ) -> dict[str, Any]:
     raw_name = row.get("文件名", "").strip()
     display_name, markdown_url = extract_markdown_link(raw_name)
     display_name = display_name or raw_name
-    candidate = file_candidates.get(normalized_resource_key(display_name))
+    matches = matching_resources(display_name, row.get("文件类型", ""), file_candidates)
+    if len(matches) > 1:
+        names = ", ".join(path.name for path in matches)
+        raise ValueError(f"{category_dir}/README.md: “{display_name}”匹配到多个资源：{names}")
+    candidate = matches[0] if matches else None
     path = relative_posix(candidate, repo_root) if candidate else ""
     source_text, source_url = extract_markdown_link(row.get("来源", ""))
     remark_text, remark_url = extract_markdown_link(row.get("备注", ""))
