@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "course_count": 161,
-  "resource_count": 1274,
+  "course_count": 162,
+  "resource_count": 1277,
   "categories": [
     "复习资料",
     "历年试题",
@@ -1139,6 +1139,19 @@
       },
       "github_url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%9C%80%E4%BC%98%E5%8C%96",
       "download_url": "https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%9C%80%E4%BC%98%E5%8C%96"
+    },
+    {
+      "name": "机器学习理论与算法（软件学院）",
+      "path": "课程目录/机器学习理论与算法（软件学院）",
+      "resource_count": 3,
+      "category_counts": {
+        "复习资料": 2,
+        "历年试题": 1,
+        "作业": 0,
+        "教材": 0
+      },
+      "github_url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%90%86%E8%AE%BA%E4%B8%8E%E7%AE%97%E6%B3%95%EF%BC%88%E8%BD%AF%E4%BB%B6%E5%AD%A6%E9%99%A2%EF%BC%89",
+      "download_url": "https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%90%86%E8%AE%BA%E4%B8%8E%E7%AE%97%E6%B3%95%EF%BC%88%E8%BD%AF%E4%BB%B6%E5%AD%A6%E9%99%A2%EF%BC%89"
     },
     {
       "name": "机械制图",
@@ -10055,6 +10068,48 @@
       "file_size": "1.02 MB",
       "updated_at": "",
       "remark": ""
+    },
+    {
+      "course": "机器学习理论与算法（软件学院）",
+      "category": "复习资料",
+      "name": "机器学习理论与算法（软件学院）-2026年秋某班最后一课总结-期末备考指南",
+      "path": "课程目录/机器学习理论与算法（软件学院）/复习资料/机器学习理论与算法（软件学院）-2026年秋某班最后一课总结-期末备考指南.md",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%90%86%E8%AE%BA%E4%B8%8E%E7%AE%97%E6%B3%95%EF%BC%88%E8%BD%AF%E4%BB%B6%E5%AD%A6%E9%99%A2%EF%BC%89/%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%90%86%E8%AE%BA%E4%B8%8E%E7%AE%97%E6%B3%95%EF%BC%88%E8%BD%AF%E4%BB%B6%E5%AD%A6%E9%99%A2%EF%BC%89-2026%E5%B9%B4%E7%A7%8B%E6%9F%90%E7%8F%AD%E6%9C%80%E5%90%8E%E4%B8%80%E8%AF%BE%E6%80%BB%E7%BB%93-%E6%9C%9F%E6%9C%AB%E5%A4%87%E8%80%83%E6%8C%87%E5%8D%97.md",
+      "is_local": true,
+      "source": "PR",
+      "author": "WillXu0313",
+      "file_type": "Markdown",
+      "file_size": "10.8 KB",
+      "updated_at": "2026年12月15日",
+      "remark": "考前串讲整理，分值为课堂估计。"
+    },
+    {
+      "course": "机器学习理论与算法（软件学院）",
+      "category": "复习资料",
+      "name": "机器学习理论与算法（软件学院）-模拟题与参考答案",
+      "path": "课程目录/机器学习理论与算法（软件学院）/复习资料/机器学习理论与算法（软件学院）-模拟题与参考答案.pdf",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%90%86%E8%AE%BA%E4%B8%8E%E7%AE%97%E6%B3%95%EF%BC%88%E8%BD%AF%E4%BB%B6%E5%AD%A6%E9%99%A2%EF%BC%89/%E5%A4%8D%E4%B9%A0%E8%B5%84%E6%96%99/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%90%86%E8%AE%BA%E4%B8%8E%E7%AE%97%E6%B3%95%EF%BC%88%E8%BD%AF%E4%BB%B6%E5%AD%A6%E9%99%A2%EF%BC%89-%E6%A8%A1%E6%8B%9F%E9%A2%98%E4%B8%8E%E5%8F%82%E8%80%83%E7%AD%94%E6%A1%88.pdf",
+      "is_local": true,
+      "source": "PR",
+      "author": "WillXu0313",
+      "file_type": "PDF",
+      "file_size": "1.34 MB",
+      "updated_at": "2026年12月14日",
+      "remark": "59 页，含题目索引、开卷速查和非官方参考答案。"
+    },
+    {
+      "course": "机器学习理论与算法（软件学院）",
+      "category": "历年试题",
+      "name": "2026年秋-机器学习理论与算法（软件学院）-期末考试-含非官方答案-回忆版",
+      "path": "课程目录/机器学习理论与算法（软件学院）/历年试题/2026年秋-机器学习理论与算法（软件学院）-期末考试-含非官方答案-回忆版.md",
+      "url": "https://github.com/Xovee/uestc-course/blob/main/%E8%AF%BE%E7%A8%8B%E7%9B%AE%E5%BD%95/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%90%86%E8%AE%BA%E4%B8%8E%E7%AE%97%E6%B3%95%EF%BC%88%E8%BD%AF%E4%BB%B6%E5%AD%A6%E9%99%A2%EF%BC%89/%E5%8E%86%E5%B9%B4%E8%AF%95%E9%A2%98/2026%E5%B9%B4%E7%A7%8B-%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E7%90%86%E8%AE%BA%E4%B8%8E%E7%AE%97%E6%B3%95%EF%BC%88%E8%BD%AF%E4%BB%B6%E5%AD%A6%E9%99%A2%EF%BC%89-%E6%9C%9F%E6%9C%AB%E8%80%83%E8%AF%95-%E5%90%AB%E9%9D%9E%E5%AE%98%E6%96%B9%E7%AD%94%E6%A1%88-%E5%9B%9E%E5%BF%86%E7%89%88.md",
+      "is_local": true,
+      "source": "PR",
+      "author": "",
+      "file_type": "Markdown",
+      "file_size": "18.1 KB",
+      "updated_at": "",
+      "remark": "由 WillXu0313 通过 PR #171 贡献。开卷，满分 100 分（简答题 40 分、计算题 60 分）。第 6 题后三问由 AI 模拟，第 6、8、9 题含补配数据。参考答案非官方。"
     },
     {
       "course": "机械制图",
