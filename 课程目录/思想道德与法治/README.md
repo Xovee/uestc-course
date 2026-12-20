@@ -1,8 +1,17 @@
 # 思想道德与法治
 
-课程介绍。
+## 课程资料
+
+两份资料均对应 2021 年版教材。[分章知识点及练习题](复习资料/思想道德与法制（2021）-知识点及练习题)包含绪论和第一至第五章，**缺少第六章**。另有[《思想道德与法治》练习题（教师版）](复习资料/《思想道德与法治%282021版%29》练习题（教师版）.pdf)。
+
+[复习资料目录](复习资料/README.md)
+
+分章文件名沿用“思想道德与法制”的写法。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/思想道德与法治)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/思想道德与法治)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

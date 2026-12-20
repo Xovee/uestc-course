@@ -1,6 +1,18 @@
 # 数字信号处理
 
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2012 年秋季期末 A 卷](历年试题/2012年秋-期末考试-A卷-有答案.pdf)为开卷，附答案。同年[春季期末卷](历年试题/2012年春-期末考试-无答案.pdf)为闭卷，无答案。另有 2011 年春、2009 年秋及[2007 年秋季英文卷](历年试题/2007年秋-期末考试-无答案.pdf)。 |
+| [复习资料](复习资料/README.md) | 分章习题均为 Word 文档，覆盖第 1 至 5 章及[第 9 章](复习资料/习题-第9章.docx)、[第 10 章](复习资料/习题-第10章.docx)。 |
+
+同一年春秋两次考试的形式也可能不同，选卷时请同时核对学期和开闭卷要求。
+
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数字信号处理)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数字信号处理)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

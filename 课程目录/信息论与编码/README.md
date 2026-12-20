@@ -1,8 +1,20 @@
 # 信息论与编码
 
-课程介绍。
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2023 年春季期末卷](历年试题/信息论与编码-2023年春-期末考试-有答案.pdf)和[2022 年春季期末卷](历年试题/信息论与编码-2022年春-期末考试-有答案.pdf)均附答案。 |
+| [复习资料](复习资料/README.md) | 两份资料来自河畔，可按年份搭配试卷使用。[2023 年版](复习资料/信息论与编码-2023年复习资料.pptx)为课件，[2022 年版](复习资料/信息论与编码-2022年复习资料.pdf)为 PDF。 |
+
+## 相关课程
+
+相近课程另有[信息论](../信息论/README.md)和[信息论导论](../信息论导论/README.md)，选卷时请核对课程全名。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/信息论与编码)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/信息论与编码)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

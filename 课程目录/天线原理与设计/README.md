@@ -1,8 +1,21 @@
 # 天线原理与设计
 
-课程介绍。
+## 课程资料
+
+天线原理与设计的复习笔记按正反面分别保存，两组均来自河畔。
+
+- 原版　[正面](复习资料/天线原理与设计-正面.pdf)、[背面](复习资料/天线原理与设计-背面.pdf)。
+
+- 文件名标“改”的版本　[正面](复习资料/天线原理与设计-正面-改.pdf)、[背面](复习资料/天线原理与设计-背面-改.pdf)。
+
+[复习资料目录](复习资料/README.md)
+
+打印时请选用同一版本的正反面。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/天线原理与设计)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/天线原理与设计)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

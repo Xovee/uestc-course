@@ -1,8 +1,23 @@
 # 集成电路原理
 
-课程介绍。
+2022 年春季的四份课后作业按次序保存，可按下面的主题选题。
+
+## 课程资料
+
+- [作业 1](作业/2022年春-课后作业-1.pdf)　反相器、输出电平、阈值损失和衬偏效应。
+
+- [作业 2](作业/2022年春-课后作业-2.pdf)　用不同逻辑电路实现同一逻辑关系，分析逻辑单元级联。
+
+- [作业 3](作业/2022年春-课后作业-3.pdf)　CMOS 工艺版图、或非门与差分对版图绘制。
+
+- [作业 4](作业/2022年春-课后作业-4.pdf)　运放工艺选择、静态功耗和小信号电压增益。
+
+[作业目录](作业/README.md)
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/集成电路原理)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/集成电路原理)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

@@ -1,8 +1,18 @@
 # 固体物理
 
-课程介绍。
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2022 年春季考试回忆](历年试题/2022年春-考试回忆.md)分别记录期末和补考的计算题，未附答案。需要完整作答参考时，可看 2012 年春季期末[A 卷](历年试题/2012年春-期末考试-A卷-有答案.pdf)、[B 卷](历年试题/2012年春-期末考试-B卷-有答案.pdf)及 2011 年秋季 B 卷，均附答案。 |
+| [复习资料](复习资料/README.md) | [例题、思考题、习题集及答案](复习资料/固体物理-例题思考题习题集及答案.pdf)可用于分题练习。 |
+
+2022 年的期末和补考回忆都提到晶面间距和一维单原子链，具体设问不同。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/固体物理)
-<br><h1>资源贡献</h1>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/固体物理)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

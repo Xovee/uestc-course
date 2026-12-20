@@ -1,8 +1,20 @@
 # 模式识别与机器学习
 
-课程介绍。
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2024 年秋季期末回忆](历年试题/2024年秋-期末考试-回忆版-无答案.txt)提到分类评价指标、特征变换和支持向量回归等。[2023 年秋季回忆](历年试题/2023年秋-期末考试-回忆版-无答案.txt)涉及贝叶斯决策、EM 算法、感知机和支持向量机。两份均无答案。 |
+| [复习资料](复习资料/README.md) | 河畔用户 gxy123 分享的[知识点思维导图](复习资料/知识点思维导图)按主题分为多个 `.emmx` 文件，包括 K 近邻、决策树、强化学习、概率密度估计等。 |
+
+## 相关课程
+
+软件学院《机器学习理论与算法》的资料见[单独的课程目录](../机器学习理论与算法（软件学院）/README.md)。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/模式识别与机器学习)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/模式识别与机器学习)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

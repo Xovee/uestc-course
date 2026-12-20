@@ -1,8 +1,18 @@
 # 中国近现代史纲要
 
-课程介绍。
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2026 年春季期末题目概述](历年试题/2026年春-期末考试-无答案-题目概述.md)根据河畔两篇帖子整理，列出题型、分值和主观题题目，无答案。 |
+| [复习资料](复习资料/README.md) | 用[时间轴](复习资料/时间轴.pdf)梳理事件顺序，按章练习可看[选择题及答案](复习资料/中国近代史选择题.docx)和[学习思考题](复习资料/中国近现代史纲要学习思考题.docx)，考前查漏可看[易错选择题汇总](复习资料/近代史易错选择题汇总.pdf)。 |
+
+据当次回忆，选择题 30 分、判断题 20 分、简答题 20 分、论述题 30 分。主观题可结合[专题大题整理](复习资料/大题整理.docx)练习。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/中国近现代史纲要)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/中国近现代史纲要)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

@@ -1,7 +1,17 @@
 # 中国特色社会主义理论与实践
 
+## 课程资料
+
+想梳理课程知识点，可以先看 2018 年整理的[知识点 PDF 版](复习资料/中特（2018）知识点-PDF版.pdf)或[可编辑的 Word 版](复习资料/中特（2018）知识点-Word版.docx)。查找报告和会议材料，可看[2023 年新中特资料](复习资料/2023新中特资料：二十大报告、十九届六中全会、党的百年奋斗总结.pdf)和[“十个明确、十四个坚持、十三个方面成就”整理](复习资料/10明确+14坚持+13方面成就.pdf)。
+
+[2020 年秋季考试说明与资料](复习资料/2020秋中特考试说明与资料.zip)是当学期的压缩包。目录中还收录了肖秀荣等人的考研政治复习材料，选用时请对照本学期的教学内容。
+
+[复习资料目录](复习资料/README.md)
 
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/中国特色社会主义理论与实践)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/中国特色社会主义理论与实践)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

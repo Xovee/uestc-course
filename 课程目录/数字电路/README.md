@@ -1,8 +1,21 @@
 # 数字电路
 
-课程介绍。
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2017 年春季期末卷](历年试题/2017年春-期末考试-无答案.pdf)的卷面科目为《数字逻辑设计及应用》，无答案。 |
+| [复习资料](复习资料/README.md) | [电子科技大学数字电路期末考试样题](复习资料/电子科技大学数字电路期末考试样题完整版.docx)涉及数制、最小项、触发器和移位寄存器等。 |
+| [作业](作业/README.md) | [2026 年春季作业（计算机，文泉）](作业/计算机-2026春-文泉)按章整理，涵盖数制与码制、逻辑代数、触发器、Verilog 和 PLD 等。[部分章节的答案](作业/计算机-2026春-文泉/答案/)分为 B、T 两组，请按题目核对。 |
+
+## 相关课程
+
+[数字逻辑](../数字逻辑/README.md)也收录了《数字逻辑设计及应用》的试卷，其中有英文卷和附答案的版本。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数字电路)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数字电路)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

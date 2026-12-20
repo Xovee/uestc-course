@@ -1,8 +1,15 @@
 # 等离子体理论与应用
 
-课程介绍。
+## 课程资料
+
+[2024 年秋季期末考试回忆版](历年试题/等离子体理论与应用-2024年秋-期末考试-回忆版.txt)来自河畔，按题列出了德拜长度、等离子体振荡频率、恒定场中的漂移速度和色散关系等考点。部分题目只记录了推导目标，可配合课后作业复习。
+
+[历年试题目录](历年试题/README.md)
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/等离子体理论与应用)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/等离子体理论与应用)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

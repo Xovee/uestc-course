@@ -1,8 +1,17 @@
 # 线性代数与空间解析几何
 
-课程介绍。
+## 课程资料
+
+[2009 年秋季期末 A 卷](历年试题/2009年秋-期末考试-无答案.pdf)共三页，卷面考试日期为 2010 年 1 月 19 日，时长 120 分钟，未附答案。
+
+[历年试题目录](历年试题/README.md)
+
+如果课表上的科目为《线性代数》，请先查看[线性代数](../线性代数/README.md)目录。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/线性代数与空间解析几何)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/线性代数与空间解析几何)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

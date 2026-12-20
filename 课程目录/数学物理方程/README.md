@@ -1,8 +1,17 @@
 # 数学物理方程
 
-课程介绍。
+## 课程资料
+
+河畔的 2022 年秋季期末考试回忆有[文字版](历年试题/2022年秋-期末考试-回忆版-无答案.txt)和[第二份回忆（图片）](历年试题/2022年秋-期末考试-回忆版2-无答案)。文字版提到圆锥纵向振动、混合边界条件、行波法和热传导方程等。另有[2021 年秋季回忆图片](历年试题/2021年秋-期末考试-回忆版-无答案)。三份均无答案。
+
+[历年试题目录](历年试题/README.md)
+
+第二份回忆的原文件没有扩展名，如无法预览，可下载后用图片查看器打开。另见[数学物理方法](../数学物理方法/README.md)中的分专题习题解答。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数学物理方程)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数学物理方程)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

@@ -1,8 +1,17 @@
 # 天线测量
 
-课程介绍。
+## 课程资料
+
+[2024 年秋季本科期末考试回忆版](复习资料/2024年秋-期末考试-回忆版.txt)来自河畔。作者按题型回顾了方向图转换、相对法测增益、弗利斯传输公式和最小测试距离推导，也提到了卫星接收实验中的操作细节。
+
+[复习资料目录](复习资料/README.md)
+
+部分题目只保留了考点或解题方法，未记录完整数据。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/天线测量)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/天线测量)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

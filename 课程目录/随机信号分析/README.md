@@ -1,8 +1,18 @@
 # 随机信号分析
 
-课程介绍。
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | 有 2008 至 2016 年的期末试卷，均标注有答案。2015 年春季 A 卷有[PDF 版](历年试题/2015年春-期末考试-有答案-A卷-PDF版.pdf)和[Word 版](历年试题/2015年春-期末考试-有答案-A卷-Word版.doc)，另有[2016 年春季 B 卷](历年试题/2016年春-期末考试-有答案-B卷.pdf)。 |
+| [复习资料](复习资料/README.md) | 四份讲稿依次为[随机变量](复习资料/讲稿一-随机变量.doc)、[随机过程](复习资料/讲稿二-随机过程.doc)、[系统响应](复习资料/讲稿三-系统响应.doc)和[窄带](复习资料/讲稿四-窄带.doc)。另有[课后题答案](复习资料/课后题答案.pdf)，对应教材未注明。 |
+
+2012 年春季 A 卷和 2015 年春季 A 卷 PDF 版标注“一页纸开卷”，其他年份的考试形式请分别核对。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/随机信号分析)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/随机信号分析)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

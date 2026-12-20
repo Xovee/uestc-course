@@ -1,8 +1,18 @@
 # 通信电路与系统
 
-课程介绍。
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [往年试题与答案](历年试题/往年真题-有答案-版本不详.zip)打包为 ZIP 文件，具体年份和试卷版本未注明。 |
+| [复习资料](复习资料/README.md) | 河畔分享的[《通信电路与系统》一页纸](复习资料/通信电路与系统-一页纸-zxy.pdf)为两页 PDF，涉及无线通信系统架构、接收机、传输线、噪声系数和噪声温度等。 |
+
+“一页纸”是资料名称，不能据此判断本学期的考试形式。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/通信电路与系统)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/通信电路与系统)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

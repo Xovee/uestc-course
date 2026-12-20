@@ -1,7 +1,20 @@
 # 计算机网络编程
 
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2025 年春季期中练习](历年试题/计算机网络编程-2025年春-期中练习-无答案.jpg)为图片，无答案。2011 年春季期末[A 卷](历年试题/计算机网络编程-2011年春-期末考试-A卷-有答案.docx)和[B 卷](历年试题/计算机网络编程-2011年春-期末考试-B卷-有答案.docx)均附答案，卷面标明闭卷、120 分钟。 |
+| [复习资料](复习资料/README.md) | [计算机网络编程大题](复习资料/计算机网络编程-大题.docx)按问答整理，从指定服务器位置的几种方法及其优缺点讲起。 |
+
+## 相关课程
+
+相近课程另有[网络编程](../网络编程/README.md)和[计算机网络](../计算机网络/README.md)。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/计算机网络编程)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/计算机网络编程)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

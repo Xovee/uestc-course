@@ -1,8 +1,18 @@
 # 通信原理
 
-课程介绍。
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | 2014 年秋季期末[A 卷（Word）](历年试题/2014年秋-期末考试-有答案.doc)和 2013 年秋季期末[A 卷（图片）](历年试题/2013年秋-期末考试-有答案)均附答案。两次考试都标为“一页纸开卷”。 |
+| [复习资料](复习资料/README.md) | [李晓峰课后习题答案](复习资料/李晓峰-课后习题答案.pdf)为 PDF，目录未列明教材版次，请按题干核对。 |
+
+往年试卷的资料携带规定只适用于对应学期。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/通信原理)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/通信原理)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

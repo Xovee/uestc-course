@@ -1,8 +1,18 @@
 # 现代数字通信
 
-课程介绍。
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2022 年春季期末回忆](历年试题/2022年春-期末考试-回忆版-无答案.md)记录了一次开卷考试，选择和填空共 30 分，五道大题共 70 分。大题涉及连续相位调制、自相关函数、功率谱密度和匹配滤波器等。 |
+| [复习资料](复习资料/README.md) | [2019 年及 2022 至 2025 年回忆题汇总](复习资料/数字通信-2019、2022到2025年回忆版试题.docx)为 Word 文档，另有网友整理的[2018 年试题](复习资料/数字通信-2018-试题-网友汇总版.pdf)和[2014 年试题](复习资料/数字通信-2014-试题-网友汇总版.pdf)。 |
+
+多年份的回忆合集收在复习资料中，按学期找题时可与历年试题目录对照。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/现代数字通信)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/现代数字通信)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

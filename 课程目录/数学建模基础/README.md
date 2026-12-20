@@ -1,8 +1,19 @@
 # 数学建模基础
 
-课程介绍。
+## 课程资料
+
+[2024 年春季期末 A 卷（PDF）](历年试题/数学建模基础-2024年春-期末考试-无答案.pdf)和[2023 年春季期末 A 卷（Word）](历年试题/数学建模基础-2023年春-期末考试-无答案.docx)均为 90 分钟开卷考试，未附答案。2024 年卷的第一题要求根据距离和速度确定最短时间内的会合方案。
+
+[历年试题目录](历年试题/README.md)
+
+## 相关课程
+
+[数学建模方法](../数学建模方法/README.md)也收录了这两个学期的试卷。两门课在同一天考试，选卷时请看卷首的考试科目。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数学建模基础)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数学建模基础)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

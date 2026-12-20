@@ -1,8 +1,25 @@
 # 产品开发流程
 
+2025 年春季的五份作业均采用问答形式，可按主题查阅。
 
+## 课程资料
+
+- [作业 1a](作业/产品开发流程-2025年春-作业1a.docx)　产品开发管理模式、5W1H 和集成产品开发（IPD）。
+
+- [作业 2a](作业/产品开发流程-2025年春-作业2a.docx)　产品合格标准、利润来源和成本构成。
+
+- [作业 3a](作业/产品开发流程-2025年春-作业3a.docx)　产品开发团队（PDT）与职能部门的分工。
+
+- [作业 4a](作业/产品开发流程-2025年春-作业4a.docx)　决策评审点和评审内容。
+
+- [作业 5a](作业/产品开发流程-2025年春-作业5a.docx)　可行性分析报告、版本配套表和物料清单。
+
+[作业目录](作业/README.md)
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/产品开发流程)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/产品开发流程)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

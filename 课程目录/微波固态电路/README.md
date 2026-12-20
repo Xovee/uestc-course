@@ -1,7 +1,17 @@
 # 微波固态电路
 
+## 课程资料
+
+zhilan 的[资料说明与部分考试回顾](复习资料/资料和部分考试回顾.txt)列出了当次考点和打印尺寸。两份“一页纸”由微风2003 整理、zhilan 修订，见[第 1 份](复习资料/微波固态电路一页纸-1.pdf)和[第 2 份](复习资料/微波固态电路一页纸-2.pdf)。
+
+[第 3 至 6 章概念解释](复习资料/微波固态电路概念解释（3-6）.docx)涉及互调失真、三阶交调截点和巴伦等。zhilan 说明这份笔记参考了网络资料和 AI 回答，只覆盖个人复习时遇到的部分概念。
+
+[复习资料目录](复习资料/README.md)
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/微波固态电路)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/微波固态电路)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

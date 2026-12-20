@@ -1,8 +1,17 @@
 # C语言
 
-课程介绍。
+## 课程资料
+
+[C 语言机考经验](复习资料/机考经验.txt)来自清水河畔，记录了一次四道题的上机考试。作者介绍了前三题与码图作业的关系，并以平面点集中最近两点的距离为例，提醒读者留意输入中的异常情况。
+
+[复习资料目录](复习资料/README.md)
+
+文中没有注明考试学期。机考时能否查阅资料或使用已有代码，请遵守当次考试规则。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/C语言)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/C语言)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

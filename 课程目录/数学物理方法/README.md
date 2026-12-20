@@ -1,8 +1,19 @@
 # 数学物理方法
 
-课程介绍。
+## 课程资料
+
+习题解答按内容分成[复变函数部分（课件）](复习资料/习题解答（复变函数部分）.pptx)和[数学物理方程部分（PDF）](复习资料/习题答案（数学物理方程部分）.pdf)。
+
+[期末练习卷目录](复习资料/期末练习卷)中有一套中期练习卷和三套期末练习卷，每套的题目和答案分别保存。
+
+[复习资料目录](复习资料/README.md)
+
+如需《数学物理方程》的考试回忆，请看[数学物理方程](../数学物理方程/README.md)。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数学物理方法)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数学物理方法)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

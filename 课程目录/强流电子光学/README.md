@@ -1,8 +1,17 @@
 # 强流电子光学
 
-课程介绍。
+## 课程资料
+
+[2022 年秋季期末考试回忆版](历年试题/2022年秋-期末考试-回忆版-无答案.docx)记录了双圆筒电极电场、电子在电磁场中的运动轨迹和电子显微镜等题目，未附答案。
+
+[历年试题目录](历年试题/README.md)
+
+历年试题目录将科目标为《电子光学》。回忆可能有出入，请先对照课程名称和教学范围。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/强流电子光学)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/强流电子光学)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

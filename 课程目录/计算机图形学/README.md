@@ -1,6 +1,19 @@
 # 计算机图形学
 
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | liu677133 贡献的[2026 年秋季期末回忆版](历年试题/2026年秋-计算机图形学-期末考试-无答案-回忆版.md)记录了四道简答题和四道综合计算题，无答案。综合题涉及反走样、三维旋转、线段裁剪和 Bézier 曲线。 |
+| [复习资料](复习资料/README.md) | [计算机图形学复习资料](复习资料/计算机图形学.pdf)共 32 页，从建模、渲染、动画及图形显示设备讲起。 |
+| [作业](作业/README.md) | [作业答案目录](作业/计算机图形学-作业答案)按第一次至第四次作业分别保存 Word 文档。 |
+
+判断题和选择题只记下了题量，分别为 20 道和 10 道。部分计算题缺少原始数值，练习时可先写出变换矩阵或裁剪步骤。
+
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/计算机图形学)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/计算机图形学)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

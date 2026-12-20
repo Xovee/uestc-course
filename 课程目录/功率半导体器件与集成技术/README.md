@@ -1,8 +1,17 @@
 # 功率半导体器件与集成技术
 
-课程介绍。
+## 课程资料
+
+这里有两版“一页纸”复习笔记，分别整理于[2022 年 6 月](复习资料/功率半导体器件与集成技术-一页纸-2022年6月.pdf)和[2018 年 6 月](复习资料/功率半导体器件与集成技术-一页纸-2018年6月.pdf)。2022 年版共两页，开篇介绍电力电子器件及其在功率变换中的用途。
+
+[复习资料目录](复习资料/README.md)
+
+“一页纸”是文件名中的标注，考试能否携带资料请以当次通知为准。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/功率半导体器件与集成技术)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/功率半导体器件与集成技术)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

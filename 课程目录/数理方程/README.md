@@ -1,8 +1,21 @@
 # 数理方程
 
-课程介绍。
+## 课程资料
+
+- [数理方程笔记](复习资料/数理方程笔记)　按八个专题整理，从建立和化简方程讲到分离变量法、格林函数法、贝塞尔函数和勒让德多项式。
+
+- [数理方程习题](复习资料/数理方程习题)　按年份归档，收录 2010 年、2012 至 2015 年及 2019 年的习题。
+
+- [数理方程模拟题](复习资料/数理方程模拟题)　目录内为参考答案，第一套单列，第二、三套合在一份 PDF 中。
+
+[复习资料目录](复习资料/README.md)
+
+另见[数学物理方程](../数学物理方程/README.md)的期末考试回忆。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数理方程)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数理方程)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

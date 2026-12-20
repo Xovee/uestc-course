@@ -1,8 +1,17 @@
 # 数据科学
 
-课程介绍。
+## 课程资料
+
+[2026 年研究生课程考试回忆](历年试题/数据科学-2026年-课程考试-无答案-回忆版.txt)来自河畔。当次考试为闭卷，回忆中列出了数据来源分类、金字塔模型、分位数图、奇异值分解和最大最小规范化等考点。
+
+[历年试题目录](历年试题/README.md)
+
+作者注明有一处填空未能回忆，资料未附答案。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数据科学)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数据科学)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

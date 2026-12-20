@@ -1,8 +1,17 @@
 # 微波技术基础
 
-课程介绍。
+## 课程资料
+
+[考试回忆](复习资料/回忆版.txt)按选择、填空、简答和画图等题型记录考点，包括色散、矩形波导开槽，以及同轴线、矩形波导和微带线的场分布。原文未注明考试学期，部分题目仅有大意。
+
+[复习资料目录](复习资料/README.md)
+
+如需微波与天线合讲课程的资料，请看[微波技术与天线](../微波技术与天线/README.md)。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/微波技术基础)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/微波技术基础)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

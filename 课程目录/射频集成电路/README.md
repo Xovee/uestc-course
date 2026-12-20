@@ -1,8 +1,16 @@
 # 射频集成电路
 
-课程介绍。
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2026 年春季期末回忆](历年试题/射频集成电路-2026年春-期末考试-回忆版-无答案.txt)来自游飞老师的 CMOS 射频集成电路研究生课程，提到 MOSFET 和 FinFET 的沟道辨识。[2023 年考题回忆](历年试题/射频集成电路-2023年-考题回忆版-无答案.txt)涉及芯片剖面、噪声和输入阻抗等。两份均无答案。 |
+| [复习资料](复习资料/README.md) | [历年试题复习资料](复习资料/一些历年试题复习资料.zip)为河畔分享的 ZIP 压缩包。 |
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/射频集成电路)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/射频集成电路)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

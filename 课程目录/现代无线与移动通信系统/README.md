@@ -1,8 +1,21 @@
 # 现代无线与移动通信系统
 
-课程介绍。
+## 课程资料
+
+三份春季期末考试回忆均未附答案。
+
+- 2026 年　闭卷，原目录标注**来源权属待确认**。
+
+- [2023 年](历年试题/2023年春-期末考试-无答案-回忆版.txt)　涉及 CDMA 关键技术、NR 物理信道、GSM 子系统和 LTE 参考信号。
+
+- [2021 年](历年试题/2021年春-期末考试-无答案-回忆版.txt)　作者回忆当次填空题 30 分、简答题 70 分。
+
+[历年试题目录](历年试题/README.md)
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/现代无线与移动通信系统)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/现代无线与移动通信系统)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

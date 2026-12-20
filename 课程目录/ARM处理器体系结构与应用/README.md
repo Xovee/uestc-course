@@ -1,6 +1,16 @@
 # ARM处理器体系结构与应用
 
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [复习资料](复习资料/README.md) | [2024 年复习课件](复习资料/复习（2024年）.ppt)和[2017 年复习课件](复习资料/复习（2017年4月18日）.ppt)可按授课年份对照使用。另有[第七章参考答案](复习资料/第七章参考答案.pptx)，使用前请核对教材章节。 |
+| [教材](教材/README.md) | 书目包括《ARM9 嵌入式系统开发与应用》《ARM MCU 开发工具 MDK 使用入门》和 S3C2440 手册。 |
+
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/ARM处理器体系结构与应用)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/ARM处理器体系结构与应用)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

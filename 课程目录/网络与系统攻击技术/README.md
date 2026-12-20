@@ -1,7 +1,19 @@
 # 网络与系统攻击技术
 
+## 课程资料
+
+Joseph 整理的[课程笔记](复习资料/网络与系统攻击技术.md)为 Markdown 文档，可直接在线阅读。
+
+[复习资料目录](复习资料/README.md)
+
+## 离线阅读
+
+笔记通过相对路径引用[配图目录](复习资料/assets/)。下载后请保留 `网络与系统攻击技术.md` 和 `assets` 文件夹的同级关系，单独保存笔记会缺图。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/网络与系统攻击技术)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/网络与系统攻击技术)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

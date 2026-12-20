@@ -1,8 +1,23 @@
 # 汇编语言程序设计
 
-课程介绍。
+## 课程资料
+
+三套综合练习均为 Word 文档，以下列出每套开头的题目，方便按考点选题。
+
+- [综合练习题 1](复习资料/综合练习题1.doc)　无符号数比较、8086/8088 处理器。
+
+- [综合练习题 2](复习资料/综合练习题2.doc)　条件转移、串比较指令的重复条件。
+
+- [综合练习题 3](复习资料/综合练习题3.doc)　方向标志、指令隐含的段寄存器。
+
+[复习资料目录](复习资料/README.md)
+
+另见[汇编语言与微机接口技术](../汇编语言与微机接口技术/README.md)的期末复习课件与书目。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/汇编语言程序设计)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/汇编语言程序设计)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

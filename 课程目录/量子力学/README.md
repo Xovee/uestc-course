@@ -1,8 +1,16 @@
 # 量子力学
 
-课程介绍。
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2007 年秋季期末 A 卷](历年试题/2007年秋-期末考试-有答案-A卷.docx)为闭卷考试，附答案，原文件名为《电子科技大学量子力学典型考题》。 |
+| [复习资料](复习资料/README.md) | 按题型复习可看[填空和简答知识点](复习资料/量子力学--填空和简答知识点.pdf)。[量子力学复习](复习资料/量子力学复习.pdf)共四页，梳理了波函数、散射、隧道效应和本征值问题等内容。 |
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/量子力学)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/量子力学)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

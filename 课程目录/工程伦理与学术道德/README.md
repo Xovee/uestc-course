@@ -1,7 +1,17 @@
 # 工程伦理与学术道德
 
+## 课程资料
+
+按题型练习可看[《工程伦理》在线学堂课后题及答案](复习资料/工程伦理在线学堂所有试题及答案汇总.pdf)，由清水河畔用户“机器不学习”和同学共同整理，含单选、多选和判断题。另有[客观题复习材料](复习资料/考试复习题-客观题.docx)。
+
+《工程伦理与学术道德》习题答案打印版有[PDF](复习资料/工程伦理与学术道德习题答案打印版-PDF版.pdf)和[Word](复习资料/工程伦理与学术道德习题答案打印版-Word版.docx)两种格式，可按需打印或加注。
+
+[复习资料目录](复习资料/README.md)
+
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/工程伦理与学术道德)
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/工程伦理与学术道德)
 
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

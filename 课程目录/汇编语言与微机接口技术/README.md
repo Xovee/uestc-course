@@ -1,5 +1,20 @@
 # 汇编语言与微机接口技术
 
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [复习资料](复习资料/README.md) | [期末复习课件](复习资料/期末复习.pptx)和[课后作业参考答案](复习资料/课后作业参考答案.docx)分别为 PPT 和 Word 文档。作业答案未注明教材版本，请按题干核对。 |
+| [教材](教材/README.md) | 书目列出《微机原理与接口技术：基于 8086 和 Proteus 仿真》第 2 版，以及廖建明的《汇编语言程序设计》。 |
+
+## 相关课程
+
+需要按指令和寻址方式练习时，可看[汇编语言程序设计](../汇编语言程序设计/README.md)的三套综合练习。
+
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/汇编语言与微机接口技术)<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/汇编语言与微机接口技术)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

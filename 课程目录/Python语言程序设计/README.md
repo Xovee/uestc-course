@@ -1,5 +1,19 @@
 # Python语言程序设计
 
+这里收录的是陈峦老师 2019 年春季素质教育公选课的材料。
+
+## 课程资料
+
+[课程考核说明](作业/《Python语言程序设计》课程考核说明--2019.pdf)列出了平时作业和当学期的考核要求，平时作业占 50%。
+
+[第一次实验指导书](作业/Python实验指导书--第一次实验--2019-3-23.pdf)从运行 Python 程序开始，练习基本数据类型、算术运算和表达式。
+
+[作业目录](作业/README.md)
+
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/Python语言程序设计)<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/Python语言程序设计)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

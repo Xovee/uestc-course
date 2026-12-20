@@ -1,8 +1,17 @@
 # 微波测量
 
-课程介绍。
+## 课程资料
+
+[2024 年秋季期末考试回忆版](复习资料/2024年秋-期末考试-回忆版.docx)来自河畔，记录了选择、填空、简答和综合题。简答和综合题涉及频率计数器、超外差式频谱仪框图和功率测量误差。
+
+另有[微波测量笔记](复习资料/微波测量笔记.pdf)，可对照回忆中的仪器原理和测量方法复习。
+
+[复习资料目录](复习资料/README.md)
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/微波测量)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/微波测量)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

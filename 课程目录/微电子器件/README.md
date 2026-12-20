@@ -1,7 +1,18 @@
 # 微电子器件
 
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [复习资料](复习资料/README.md) | 按章复习可从[2023 年上半年分章重点](复习资料/微电子器件-复习分章节重点-2023上-张建国.pdf)入手，再做[2024 年补充题](复习资料/微电子器件补充题2024.pdf)。另有慕课客观题答案、BJT 少子分布和能带图资料。 |
+| [作业](作业/README.md) | 2023—2024 学年第二学期的[第四章补充作业](作业/2023-2024-2-第四章-补充作业.pptx)与[答案](作业/2023-2024-2-第四章-补充作业-答案.pptx)分开存放。目录还收录了 2024 年上半年第一至第五次测试的解答或补充说明。 |
+
+准备 832 初试可直接看[电子科大 832 微电子器件初试笔记](复习资料/电子科大832微电子器件初试笔记.pdf)。课程测试和考研资料的适用范围请分别核对。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/微电子器件)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/微电子器件)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

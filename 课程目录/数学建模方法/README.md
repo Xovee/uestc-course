@@ -1,8 +1,19 @@
 # 数学建模方法
 
-课程介绍。
+## 课程资料
+
+[2024 年春季期末 A 卷（PDF）](历年试题/数学建模方法-2024年春-期末考试-无答案.pdf)和[2023 年春季期末 A 卷（Word）](历年试题/数学建模方法-2023年春-期末考试-无答案.docx)均为 90 分钟开卷考试，未附答案。2024 年卷从养老院一周蔬菜菜单的优化问题开始。
+
+[历年试题目录](历年试题/README.md)
+
+## 使用说明
+
+PDF 的考试日期为 **2024 年 6 月 22 日**，卷首学年却写作“2022—2023”。目录按考试日期归入 2024 年春季。另一个科目[数学建模基础](../数学建模基础/README.md)有同日试卷，请按科目选用。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数学建模方法)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数学建模方法)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

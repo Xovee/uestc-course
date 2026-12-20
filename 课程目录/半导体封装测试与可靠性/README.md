@@ -1,8 +1,17 @@
 # 半导体封装测试与可靠性
 
-课程介绍。
+## 课程资料
+
+[2023 年秋季期末考试回忆](复习资料/2023年秋-期末考试-回忆版本.md)收在复习资料目录。作者记录了填空题和大题的考查内容，包括可靠性计算、封装知识和作业中出现过的 CMOS 抗闩锁设计。
+
+[复习资料目录](复习资料/README.md)
+
+文中关于携带课件和作业的建议只对应当次考试。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/半导体封装测试与可靠性)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/半导体封装测试与可靠性)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

@@ -1,8 +1,17 @@
 # 信号检测与估计
 
-课程介绍。
+## 课程资料
+
+[期末自救指南](复习资料/信号检测与估计-期末自救指南.txt)是 2025 年 1 月发表于河畔的个人复习经验，介绍了作者如何结合例题和往年试题准备开卷考试。
+
+练习可用[Homework](复习资料/Homework.pdf)，核对往年解法可查[2014—2019 年期末试题答案整理](复习资料/14-19信检期末试题答案整理.pdf)。河畔分享者提醒，[易考易学复习资料](复习资料/信号检测与估计（易考易学）.pdf)的侧重点与本校课程不完全一致。
+
+[复习资料目录](复习资料/README.md)
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/信号检测与估计)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/信号检测与估计)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

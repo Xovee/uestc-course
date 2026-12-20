@@ -1,8 +1,17 @@
 # 入党
 
-课程介绍。
+## 课程资料
+
+入党积极分子题库按题型分为四份 PDF，可直接选择[单选题](复习资料/入党积极分子题库-单选.pdf)、[多选题](复习资料/入党积极分子题库-多选.pdf)、[判断题](复习资料/入党积极分子题库-判断.pdf)或[填空题](复习资料/入党积极分子题库-填空.pdf)。
+
+[复习资料目录](复习资料/README.md)
+
+题库未注明适用年份，涉及政策和党章条文的题目请对照当期培训材料。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/入党)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/入党)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

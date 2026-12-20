@@ -1,6 +1,20 @@
 # 统计机器学习
 
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [复习资料](复习资料/README.md) | [姬艳丽老师 2022 年本科机器学习班复习笔记与考题小结](复习资料/本科机器学习-姬艳丽班%202022复习笔记&考题类型小结.md)提供语雀笔记入口。fishroll 的[机器学习资源集合](复习资料/机器学习各种相关资源集合.md)为资料索引，原文注明其中的外部链接未经验证。 |
+| [作业](作业/README.md) | 2019 年春季[第一次作业](作业/课后作业-1-2019年春.txt)要求实现贝叶斯垃圾邮件分类器并提交代码和文档。[第二次作业](作业/课后作业-2-2019年春.pdf)为课程报告要求，包括选题综述和课程学习总结。 |
+
+## 相关课程
+
+[模式识别与机器学习](../模式识别与机器学习/README.md)和[机器学习理论与算法（软件学院）](../机器学习理论与算法（软件学院）/README.md)各有独立的试卷和复习材料。
+
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/统计机器学习)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/统计机器学习)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。
