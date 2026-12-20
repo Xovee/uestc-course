@@ -1,6 +1,23 @@
 # 大学物理
 
+试卷分为[大学物理 I、II](历年试题/README.md#大学物理-iii) 和[信息与软件工程学院（信软）大学物理](历年试题/README.md#信息与软件工程学院)两组。请按课表上的课程名称选卷。
+
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | 大学物理 I、II 主要收录期末卷，部分附答案。信软另有期中卷、重修卷和考后回忆版。 |
+| [复习资料](复习资料/README.md) | [大学物理 II 期末归纳](复习资料/大学物理学II-期末内容归纳-内容归纳仅供参考.pptx)、期末练习、光的干涉选择题和量子力学习题。 |
+| [作业](作业/README.md) | [信软习题集参考答案](作业/大学物理（信软）习题集参考答案（助教修订版）.pdf)，对应 2022 年春季习题册，由助教修订。 |
+
+## 使用说明
+
+按历年试题页的说明，信软曾在一个学期内讲授力学和电学，不含光学、热学等内容。跨学院选题时，先对照本学期的教学范围。使用旧版习题集答案时，先核对题干和数据。
+
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/大学物理)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/大学物理)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

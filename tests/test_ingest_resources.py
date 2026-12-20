@@ -37,14 +37,8 @@ class IngestResourcesTest(unittest.TestCase):
         (template_root / "作业").mkdir(parents=True)
         (template_root / "历年试题").mkdir()
         (template_root / "复习资料").mkdir()
-        (template_root / "README.md").write_text(
-            "# 模板\n\n"
-            "课程介绍。\n\n"
-            "## 下载\n\n"
-            "[点击链接，下载文件夹内所有内容]"
-            "(https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/【替换为文件夹名】)\n",
-            encoding="utf-8",
-        )
+        template = Path(__file__).resolve().parents[1] / "课程目录" / "0-模板" / "README.md"
+        (template_root / "README.md").write_bytes(template.read_bytes())
         (template_root / "作业" / "README.md").write_text(
             "# 作业\n\n文件名|文件类型|文件大小|备注\n---|---|---|---\n模板作业|PDF|1 KB|\n",
             encoding="utf-8",
@@ -567,11 +561,40 @@ class IngestResourcesTest(unittest.TestCase):
         target = course_dir / "复习资料" / "新课程-复习重点.txt"
         self.assertTrue(target.exists())
         self.assertEqual(len(report["applied"]), 1)
-        self.assertIn("# 新课程", (course_dir / "README.md").read_text(encoding="utf-8"))
+        homepage = (course_dir / "README.md").read_text(encoding="utf-8")
+        self.assertTrue(homepage.startswith("# 新课程\n"))
+        self.assertIn("[复习资料](复习资料/README.md)", homepage)
+        self.assertIn("tree/main/课程目录/新课程)", homepage)
+        self.assertNotIn("作业/README.md", homepage)
+        self.assertNotIn("历年试题/README.md", homepage)
+        self.assertNotIn("【", homepage)
+        self.assertNotIn("<!--", homepage)
+        self.assertNotIn("开课历史", homepage)
         self.assertIn(
             "新课程-复习重点|Unknown|Local|Text|18 B|2024年7月8日|",
             (course_dir / "复习资料" / "README.md").read_text(encoding="utf-8"),
         )
+
+    def test_new_homepage_includes_all_batch_categories_without_overwriting_existing_pages(self) -> None:
+        entries = []
+        for category in ("作业", "复习资料", "历年试题"):
+            name = f"新课程-{category}.pdf"
+            self.touch_file(name)
+            entries.append({
+                "source": name, "apply": True,
+                "destination": {"course": "新课程", "category": category, "filename": name},
+                "metadata": {"name": name, "file_type": "PDF"},
+            })
+        ingest.apply_plan(self.incoming, self.repo, {"entries": entries})
+        course = self.course_root / "新课程"
+        page = course / "README.md"
+        content = page.read_text(encoding="utf-8")
+        for category in ("历年试题", "复习资料", "作业"):
+            self.assertEqual(content.count(f"]({category}/README.md)"), 1)
+            self.assertTrue((course / category / "README.md").exists())
+        page.write_text("# 新课程\n\n手工说明", encoding="utf-8")
+        ingest.ensure_course_readme(course, course.name, self.repo)
+        self.assertEqual(page.read_text(encoding="utf-8"), "# 新课程\n\n手工说明")
 
     def test_cli_scan_writes_json_output(self) -> None:
         self.make_course(

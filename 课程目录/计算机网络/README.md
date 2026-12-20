@@ -1,12 +1,27 @@
 # 计算机网络
 
-## 实验&代码参考
+准备校内考试，可以从 [2024 年春季期末试卷](历年试题/2024年春-期末考试-无答案.pdf) 开始，做完后再看[答案](历年试题/2024年春-期末考试-仅答案.pdf)和[非官方勘误](历年试题/2024年春-期末考试-题目表达及答案勘误-非官方.docx)。准备考研 860 的同学可以直接看[考研资料](#考研-860)。
 
-资源主题|资源简介|相关链接
----|---|---
-实现一个 Web 服务器|实现一个极为简单的 Web 响应服务器，可以获取并返回服务器上的文件内容|[Lolipop的代码](https://github.com/LolipopJ/coursework-repo/tree/master/python-TCPServer)
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | 期中、期末试卷和部分参考解答。部分试卷的科目为《计算机网络基础》，选卷时请核对科目和学院。 |
+| [复习资料](复习资料/README.md) | 分章简答题、选择题和判断题，另有 ARP 协议与交换机综合题。 |
+| [作业](作业/README.md) | 2017 年春季课后作业。 |
+
+## 考研 860
+
+[考研资料表](复习资料/README.md#考研)收录了《软件工程学科基础综合》的[2016—2019 年试题及非官方参考答案](复习资料/2016年到2018年860真题.pdf)和 [2024 年回忆版](复习资料/2024年电子科大860真题.pdf)。前一份文件名只写到 2018 年，2019 年回忆版从第 22 页开始。
+
+## 实验与代码参考
+
+[LolipopJ 的 Web 服务器示例](https://github.com/LolipopJ/uestc-coursework-repo/tree/master/python-TCPServer)演示了如何接收请求并返回服务器上的文件。
 
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/计算机网络)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/计算机网络)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

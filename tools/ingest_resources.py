@@ -724,28 +724,29 @@ def default_readme_content(category: str, repo_root: Path) -> str:
     return template if template.endswith("\n") else template + "\n"
 
 
-def fallback_course_readme_content(course: str) -> str:
-    return (
-        f"# {course}\n\n"
-        "课程介绍。\n\n"
-        "## 下载\n\n"
-        "[点击链接，下载文件夹内所有内容]"
-        f"(https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/{course})\n"
-        "<br><h1>资源贡献</h1><br>"
-        "希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！"
-        "仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)"
-        "<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。"
-        "有问题可以邮件联系我：`xovee at uestc.edu.cn` \n"
-    )
-
-
 def default_course_readme_content(course: str, repo_root: Path) -> str:
+    course_dir = repo_root / COURSE_ROOT_NAME / course
     template = read_template(repo_root, "README.md")
+    links = [
+        f"- [{category}]({category}/README.md)"
+        for category in (CATEGORY_EXAMS, CATEGORY_REVIEW, CATEGORY_ASSIGNMENTS, "教材")
+        if (course_dir / category / "README.md").is_file()
+    ]
+    navigation = "## 课程资料\n\n" + "\n".join(links) if links else ""
     if template is None:
-        return fallback_course_readme_content(course)
-    template = re.sub(r"^# .+$", f"# {course}", template, count=1, flags=re.MULTILINE)
-    template = template.replace("【替换为文件夹名】", course)
-    return template if template.endswith("\n") else template + "\n"
+        url = f"https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/{course}"
+        return (
+            f"# {course}\n\n{navigation}\n\n## 下载\n\n[下载本课程全部资料]({url})\n\n"
+            "## 资源贡献\n\n欢迎补充资料或报告问题。联系邮箱：`xovee at uestc.edu.cn`。\n"
+        )
+    template = re.sub(
+        r"<!-- 手工填写开始 -->.*?<!-- 手工填写结束 -->",
+        lambda _: navigation,
+        template,
+        flags=re.DOTALL,
+    )
+    template = re.sub(r"^# .+$", lambda _: f"# {course}", template, count=1, flags=re.MULTILINE)
+    return template.replace("【替换为文件夹名】", course).rstrip() + "\n"
 
 
 def ensure_course_readme(course_dir: Path, course: str, repo_root: Path) -> None:
@@ -884,7 +885,6 @@ def apply_plan(incoming: Path, repo_root: Path, plan: dict[str, Any]) -> dict[st
     for action in actions:
         target_dir = action.target_dir
         target_dir.mkdir(parents=True, exist_ok=True)
-        ensure_course_readme(target_dir.parent, action.course, repo_root)
 
         if action.source.is_dir():
             shutil.copytree(action.source, action.target)
@@ -899,6 +899,10 @@ def apply_plan(incoming: Path, repo_root: Path, plan: dict[str, Any]) -> dict[st
                 "readme": str(target_dir / "README.md"),
             }
         )
+
+    # Build each missing homepage once, after all categories in this batch exist.
+    for course_dir in dict.fromkeys(action.target_dir.parent for action in actions):
+        ensure_course_readme(course_dir, course_dir.name, repo_root)
 
     return {"applied": applied, "skipped": skipped}
 
