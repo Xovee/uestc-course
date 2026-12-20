@@ -1,51 +1,33 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/img/repo-banner-dark.png">
-    <img src="./assets/img/repo-banner.png" width="70%" alt="电子科技大学课程资料共享平台 · UESTC Course">
-  </picture>
-</p>
+<p align='center'><img src='./assets/img/repo-banner.png#gh-light-mode-only' width=70%></p>
+<p align='center'><img src='./assets/img/repo-banner-dark.png#gh-dark-mode-only' width=70%></p>
 
-<p align="center">
-  <strong><a href="https://xovee.github.io/uestc-course/">🔍 在线搜索资料</a></strong>&emsp;
-  <a href="./课程目录/">📚 课程目录</a>&emsp;
-  <a href="./考研目录/">🎓 考研目录</a>&emsp;
-  <a href="https://github.com/Xovee/uestc-course/issues/new?template=资源贡献.md">❤️ 贡献资料</a>
-</p>
+本仓库收录了电子科技大学 160 余门课程的 1800 多份资源，包括历年试题、复习笔记、作业和实验资料等。本仓库为非营利、永久免费的开源项目，仓库之目的即**推动知识传播**、**提高资源质量**、**降低获取成本**、**提倡无纸化学习**、**促进教育公平**，让我电学子在复习备考之时，不必再苦寻资料。仓库能有今日的积累，离不开历届同学的慷慨分享。愿诸君在此有所收获，也能将手中的资料与心得留给后来人。如对仓库有任何改进建议，还请不吝赐教。
 
-这里收录了电子科技大学 **160 余门课程**的历年试题、复习笔记、作业和实验资料，近 **1,300 条课程资源**可在线检索。项目由成电师生共同建设，非营利，永久免费。
+感谢每一位[贡献者](https://github.com/Xovee/uestc-course/blob/main/assets/贡献者名单.md)，也感谢所有未能一一列名的朋友。❤️
 
-[![仓库大小](https://img.shields.io/github/repo-size/Xovee/uestc-course.svg)](./assets/使用指南.md#资源下载)
-[![Issues](https://img.shields.io/github/issues/Xovee/uestc-course.svg)](https://github.com/Xovee/uestc-course/issues)
-[![Pull Requests](https://img.shields.io/github/issues-pr/Xovee/uestc-course.svg)](https://github.com/Xovee/uestc-course/pulls)
+![GitHub repo size](https://img.shields.io/github/repo-size/Xovee/uestc-course.svg)
 
-## 如何找资料
+## 目录
 
-- **找一份试卷**　打开[搜索页](https://xovee.github.io/uestc-course/)，输入 `图论 期末 2025`，用空格分隔关键词。选择「历年试题」分类，点击「查看」打开资料。
-- **找一门课**　进入[课程目录](./课程目录/)，用 `Ctrl+F` 或 `⌘+F` 查找课名。只收录站外链接的课程也能在这里找到，例如 [Linux 高级编程实验](./课程目录/Linux高级编程实验/README.md)。
-- **找考研资料**　[考研目录](./考研目录/)单独收录了[信号与系统](./考研目录/信号与系统/)的历年试题和复习资料。部分科目也收在课程目录里，例如 [820 操作系统](./课程目录/计算机操作系统/README.md#考研-820)、[832 微电子器件](./课程目录/微电子器件/README.md)和 [860 软件工程学科基础综合](./课程目录/计算机网络/README.md#考研-860)。
-- **下载资料**　单个文件可在 GitHub 文件页下载。想打包下载一门课的资料，可在课程首页点击「下载本课程全部资料」。站外资料请访问原链接。更多下载方式见[使用指南](./assets/使用指南.md)。
+**[课程目录](./课程目录/)** 的内容为电子科技大学所开设的各类课程，以一个课程一个文件夹为组织方式。
 
-## 贡献资料与纠错
+## 使用方法
 
-> 如果一份往年的笔记帮到了你，考完后也欢迎给下一届同学留一份。哪怕只记得一道题，或发现了一处答案错误，都值得分享。
-
-- **分享资料**　[提交资源贡献 Issue](https://github.com/Xovee/uestc-course/issues/new?template=资源贡献.md)，写上课程名、学期、来源和简要说明，拖入附件即可。回忆版、缺页或非官方答案请注明。不熟悉目录和命名也没关系，我们会协助整理。
-- **报告问题**　发现链接失效、资料放错课程或答案有误，请[告诉我们](https://github.com/Xovee/uestc-course/issues/new?template=问题说明.md)，附上文件链接和具体问题。
-- **其他方式**　也可以发邮件到 `xovee at uestc.edu.cn`，或通过 Pull Request 提交。详见[贡献指南](./assets/贡献指南.md)。
-
-上传前请确认资料可以公开分享，并去除隐私信息。版权、隐私或下架请求请按[侵权处理](./assets/侵权处理.md)私下联系维护者。
-
-## 关于项目
-
-本仓库旨在**推动知识传播**、**提高资源质量**、**降低获取成本**、**提倡无纸化学习**、**促进教育公平**，让我电学子在复习备考之时，不必再苦寻资料。
-
-仓库能有今日的积累，离不开历届同学的慷慨分享。愿诸君在此有所收获，也能将手中的资料与心得留给后来人。如对仓库有任何改进建议，还请不吝赐教。
-
-感谢每一位[贡献者](./assets/贡献者名单.md)，也感谢所有未能一一列名的朋友。❤️
+[**使用指南**](./assets/使用指南.md) 中介绍了多种仓库使用方法，包括：浏览器搜索、文件查找、资源下载、仓库 Clone、提交 Issue 等。
 
 ## UESTC Thesis：电子科技大学研究生学位论文 LaTeX 模板
 
-准备写学位论文的同学可以试试 [UESTC Thesis](https://github.com/Xovee/uestc-thesis)。模板支持用中文或英文撰写硕士、博士学位论文，提供完整示例，可在 Overleaf 在线使用，也可在本地用 XeLaTeX 编译。
+准备写学位论文的同学，欢迎试试 [**UESTC Thesis：电子科技大学研究生学位论文 LaTeX 模板**](https://github.com/Xovee/uestc-thesis)。支持硕士、博士和中英文写作，提供完整示例，可在 Overleaf 在线使用，也可在本地使用 XeLaTeX 编译。
+
+## 贡献方法
+
+[**贡献指南**](./assets/贡献指南.md) 介绍如何用 Issue、邮件或 Pull Request 新增资源、完善资料和报告问题。维护前请读[规则入口](./AGENTS.md)和[维护指南](./assets/维护指南.md)。
+
+## 其它
+
+### 贡献者名单
+
+[**贡献者名单**](./assets/贡献者名单.md) 中陈列了为本仓库做出贡献的人（不完整名单），感谢你们，❤️
 
 ## 协议与联系
 
@@ -54,28 +36,23 @@
 联系维护者 [Xovee Xu](https://www.xoveexu.com/)　`xovee at uestc.edu.cn` 或 `xovee.xu at gmail.com`
 
 <details>
-<summary>English Introduction</summary>
-
-UESTC Course is a free, nonprofit collection of study materials shared by students and faculty at the University of Electronic Science and Technology of China. It covers more than 160 courses, with nearly 1,300 entries in the searchable index.
-
-[Search the index](https://xovee.github.io/uestc-course/) using a course name, year, or keyword in Chinese, or browse the [course directory](./课程目录/) and [graduate entrance exam materials](./考研目录/).
-
-You can [share materials](https://github.com/Xovee/uestc-course/issues/new?template=resource-contribution.md) or [report an error](https://github.com/Xovee/uestc-course/issues/new?template=bug_report.md). Please share only materials you have permission to publish and remove personal information first.
-
+  <summary>English Introduction</summary>
+  <p>
+    UESTC Course brings together more than 1,800 study resources for over 160 courses at the University of Electronic Science and Technology of China (UESTC). The collection includes past exam papers, study notes, assignments, and lab materials.
+  </p>
+  <p>
+    This nonprofit, open-source project will always be free to use. Our goal is to make it easy for every UESTC student to find what they need when preparing for exams. By sharing and improving these materials together, we can keep costs down, reduce the need for printing, and give everyone access to high-quality study resources.
+  </p>
+  <p>
+    Generations of UESTC students have made this collection possible. If you find it helpful, consider sharing your own notes or study tips with the students who come after you. We also welcome suggestions for improving the collection.
+  </p>
 </details>
 
 <details>
-<summary>维护者文档</summary>
-
-[规则入口](./AGENTS.md) · [维护指南](./assets/维护指南.md) · [课程与资源模板](./assets/模板/README.md)
-
-</details>
-
-<details>
-<summary>历史下载 · 2026 年 5 月 9 日整仓快照</summary>
+<summary>全库下载（腾讯微云，2026年5月9日）</summary>
 
 访问 GitHub 较慢时，可以尝试[腾讯微云备份（2.99 GB）](https://share.weiyun.com/DUpPowAS)。这份快照不含 2026 年 5 月 9 日之后新增的资料和修订。查找新版试卷、答案或勘误，请以当前仓库为准。
 
 </details>
 
-<p align="center"><img src="./assets/img/university-motto.png" width="85%" alt="电子科技大学校训：求实求真，大气大为"></p>
+<p align='center' style='margin-top: 1em;'><img src='./assets/img/university-motto.png' width=85%></p>
