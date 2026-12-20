@@ -1,8 +1,17 @@
 # 人工智能方法
 
-计算机科学与工程学院开设课程。
+计算机科学与工程学院开设的课程。
+
+## 课程资料
+
+[人工智能方法知识点汇总](复习资料/人工智能方法知识点汇总.docx)从图灵测试和人工智能流派讲起，并比较宽度优先、深度优先和一致代价搜索的时间与空间复杂度、最优性和完备性。
+
+[复习资料目录](复习资料/README.md)
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/人工智能方法)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/人工智能方法)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

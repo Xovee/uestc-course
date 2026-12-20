@@ -1,8 +1,20 @@
 # 数学分析Ⅱ
 
-数学分析仅数学院开课，因此未作不同学院区分。
+这里收录的是数学学院《数学分析Ⅱ》的资料，未按学院另行分组。
+
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | 2026 年 5 月 6 日闭卷期中考试 A 卷，无答案。可下载[Word 版](历年试题/2026年春-期中考试-无答案-A卷.docx)，公式显示异常时可看[Markdown 版](历年试题/2026年春-期中考试-无答案-A卷.md)。 |
+| [作业](作业/README.md) | [平常小测](作业/平常小测)中的第 1 至 5 次合在一个 PDF 中，第 6 至 10 次分别保存。 |
+
+贡献者说明，期中卷按原题整理，排版与实际试卷有所不同。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数学分析Ⅱ)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn`
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数学分析Ⅱ)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

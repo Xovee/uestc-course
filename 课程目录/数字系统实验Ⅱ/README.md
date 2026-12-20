@@ -1,10 +1,18 @@
 # 数字系统实验Ⅱ
 
-数字系统实验Ⅱ（数字电路综合实验）是学校电子实验中心开设的必修实验课程。[电子实验中心](https://eec.uestc.edu.cn/index/front/?c1ID=10&c2ID=12)
+数字系统实验Ⅱ又称数字电路综合实验，是学校[电子实验中心](https://eec.uestc.edu.cn/index/front/?c1ID=10&c2ID=12)开设的必修实验课。
+
+## 课程资料
+
+[电梯项目期末验收回忆](复习资料/数字系统实验Ⅱ-电梯项目期末验收回忆.txt)整理自河畔用户 3.26.1 在 2026 年 10 月 28 日的回帖。验收前可试着说明指定模块的用途，再在自己的代码中找出设置行扫描或列扫描的位置。
+
+[复习资料目录](复习资料/README.md)
+
+原帖讨论陈英老师课上的电梯项目，回帖人未能确定自己往年的项目是否也是电梯。发帖日期不代表验收日期。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数字系统实验Ⅱ)
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数字系统实验Ⅱ)
 
 ## 资源贡献
 

@@ -1,10 +1,20 @@
 # 英语
 
-## 相似课程
+## 课程资料
 
-- 硕士研究生学位英语
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2015 年秋季通用英语考试 A 卷](历年试题/2015年秋-通用英语考试A卷-无答案.pdf)未附答案。 |
+| [复习资料](复习资料/README.md) | [读后摘要写作题型说明](复习资料/2018级第四学期读后摘要写作的题型说明.pdf)面向 2018 级第四学期，适用年级与试卷不同。 |
+
+## 相关课程
+
+GET 试卷、听力和学堂在线单元测试见[硕士研究生学位英语](../硕士研究生学位英语/README.md)。博士生书面交流资料见[博士研究生英语](../博士研究生英语/README.md)。
 
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/英语)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/英语)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

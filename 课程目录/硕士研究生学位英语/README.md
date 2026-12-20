@@ -1,10 +1,22 @@
 # 硕士研究生学位英语
 
+准备 GET 可按学期选卷。若要配合听力练习，[2013 年秋季目录](历年试题/GET-2013年秋)中有 A 卷、对应答案和 MP3 音频。
+
 ## 课程资料
 
-- [复习资料](复习资料/README.md)：学堂在线 Unit 1–8 单元测试题目与参考答案。
-- [历年试题](历年试题/README.md)
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | 从 2000 年秋季至 2018 年秋季的部分 GET 试卷。[2018 年秋季 B 卷](历年试题/GET-2018年秋-B卷-无答案.pdf)无答案，[2017 年秋季卷](历年试题/GET-2017年秋)按图片保存。 |
+| [复习资料](复习资料/README.md) | huachuanchuan 贡献的[学堂在线 Unit 1–8 单元测试汇总](复习资料/硕士研究生学位英语-学堂在线单元测试题目汇总-含非官方答案.docx)共 131 题，附非官方答案，适用学期未注明。 |
+
+## 使用说明
+
+2015 年和 2016 年的春秋目录中都有文件名标注同年 6 月的资料。搭配试卷、答案与听力时，请核对文件内的日期和卷别。
 
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/硕士研究生学位英语)<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn`
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/硕士研究生学位英语)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

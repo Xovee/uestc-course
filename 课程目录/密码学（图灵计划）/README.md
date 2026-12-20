@@ -1,10 +1,16 @@
 # 密码学（图灵计划）
 
-本目录收录图灵计划的密码学课程资料。其他班级的资料见[密码学](../密码学/)。
+本目录收录图灵计划的课程资料，其他班级请看[密码学](../密码学/README.md)。
+
+## 课程资料
+
+liu677133 贡献的[2026 年秋季期末考试回忆版](历年试题/2026年秋-密码学（图灵计划）-期末考试-无答案-回忆版.md)记录了选择题和填空题的考点，以及四道大题。部分题干不完整，未附答案。
+
+[历年试题目录](历年试题/README.md)
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/密码学（图灵计划）)
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/密码学（图灵计划）)
 
 ## 资源贡献
 

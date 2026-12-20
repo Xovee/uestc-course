@@ -1,7 +1,20 @@
 # 大国兴衰史
 
-大国兴衰史是电子科技大学为提高学生人文素养开设的素质公选课。
+学校面向学生开设的人文素质公选课。
+
+## 课程资料
+
+两份作业均来自 2018 年秋季，附参考作答。
+
+- [第一次作业·日本](作业/2018年秋-第一次作业-有答案.docx)　从菊与刀的关系讨论日本武士道精神。
+- [第二次作业·法国](作业/2018年秋-第二次作业（法国）-有答案.docx)　阅读《大外交》第三章，分析黎塞留外交与法国崛起的关系及其隐患。
+
+[作业目录](作业/README.md)
 
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/大国兴衰史)<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/大国兴衰史)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

@@ -1,8 +1,17 @@
 # 图像与视频处理
 
-本目录收集图像与视频处理课程相关资料。
+## 课程资料
+
+[2026 年春季研究生期末考试回忆版](历年试题/图像与视频处理-2026年春-期末考试-回忆版-无答案.md)来自河畔，记录了伍老师班上的四道大题，每题 25 分，无答案。前两题涉及图像滤波、直方图均衡化和 Otsu 阈值分割。
+
+[历年试题目录](历年试题/README.md)
+
+第一题最后一问的像素位置有两种回忆，原文写作中心点，跟帖提到可能是左上角点。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/图像与视频处理)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/图像与视频处理)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

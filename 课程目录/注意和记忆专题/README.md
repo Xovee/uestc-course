@@ -1,8 +1,19 @@
 # 注意和记忆专题
 
-生命学院开设的研究生选修课（非学位课）
+生命科学与技术学院开设的研究生非学位选修课。
+
+## 课程资料
+
+[2021 年春季作业要求](作业/2021年春-作业要求.txt)是围绕注意或记忆选题，撰写不少于 1,000 字的研究综述或论文解读。
+
+[同学期结课论文](作业/2021年春-注意与记忆结课论文.docx)提供了一份文献解读示例，可参考其选题和行文结构。
+
+[作业目录](作业/README.md)
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/注意和记忆专题)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/注意和记忆专题)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

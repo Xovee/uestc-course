@@ -1,14 +1,25 @@
 # 认知心理学
 
-生命学院面向研究生开设的非学位课。
+生命科学与技术学院面向研究生开设的非学位课。
+
+## 课程资料
+
+[2018 年春季实验报告](作业/2018年春-实验报告-有答案.doc)以短时记忆的提取为主题，可参考实验目的、研究背景和报告的组织方式。
+
+[作业目录](作业/README.md)
+
+同一方向的课程另见[注意和记忆专题](../注意和记忆专题/README.md)。
 
 ## 开课历史
 
-|老师名|开课学院|开课年份|
----|---|---
-|王玲|生命科学与技术学院|不详|
+| 开课时间 | 开课学院 | 任课教师 |
+| --- | --- | --- |
+| 未注明 | 生命科学与技术学院 | 王玲 |
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/认知心理学)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/认知心理学)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

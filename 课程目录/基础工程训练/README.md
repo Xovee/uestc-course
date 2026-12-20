@@ -1,7 +1,20 @@
 # 基础工程训练
 
-俗称金工实习，就是在清水河电科院边上的工程实训中心磨锤子那门课。
+同学们常说的“金工实习”，也就是在清水河校区电科院旁的工程实训中心磨锤子的那门课。
+
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [复习资料](复习资料/README.md) | [工程训练报告答案](复习资料/工程训练报告答案.pdf)。 |
+| [作业](作业/README.md) | [2014 年春季实验报告参考答案](作业/2014年春-实验报告完整参考答案.doc)和[数控雕铣报告参考答案](作业/数控雕铣报告参考答案.doc)。 |
+
+数控雕铣材料最后更新于 2007 年，设备和实验要求可能已经变化，请先核对本次实训任务书。
 
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/基础工程训练)<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/基础工程训练)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

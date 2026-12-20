@@ -1,8 +1,17 @@
 # 生物医学光电检测
 
-生命学院面向研究生开设的实验课程，亦可作为非学位课选修。
+生命科学与技术学院面向研究生开设的实验课程，可作为非学位课选修。
+
+## 课程资料
+
+[2017 年春季实验报告](作业/2017年春-实验报告-有答案.docx)以论文报告形式撰写，可参考摘要、研究目的和方法等部分的组织方式。
+
+[作业目录](作业/README.md)
 
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/生物医学光电检测)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/生物医学光电检测)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

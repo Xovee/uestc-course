@@ -1,12 +1,27 @@
 # 信息论
 
-相似课程：信息论与编码
+2026 年秋季研究生课程的期末回忆和两次作业可配合使用。需要撰写课程设计报告的同学可直接查看下方模板。
 
-## 下载
+## 课程资料
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/信息论)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | QMinitaitan 贡献的[2026 年秋季期末回忆](历年试题/2026年秋-信息论-期末考试-无答案-回忆版.pdf)记录了 11 月 19 日考试的十道题，无答案。[2025 年春季](历年试题/2025年春-信息论-期末考试-无答案-回忆版.docx)和[2023 年秋季](历年试题/2023年秋-信息论-期末考试-无答案-回忆版.pdf)的回忆均有缺漏，后者标注适用于张花国、陈伟建老师的课程。 |
+| [复习资料](复习资料/README.md) | [《信息论秘籍之大天造化掌》](复习资料/信息论秘籍之大天造化掌.zip)是 2025 年春季回忆卷的配套压缩包。 |
+| [作业](作业/README.md) | 2026 年秋季研究生[作业一](作业/信息论-2026年秋-研究生作业一.pdf)的第 8 题见[作业二](作业/信息论-2026年秋-研究生作业二.pdf)，涉及卷积码编码与 Viterbi 译码的编程要求。 |
 
 ## 课程设计报告模板
 
-[Captain-Rhino](https://github.com/Captain-Rhino) 同学贡献了一份[课程设计报告 LaTeX 模板](./信息论课程设计报告模板.tex)。
+[Captain-Rhino](https://github.com/Captain-Rhino) 贡献了[LaTeX 源文件](信息论课程设计报告模板.tex)，可先看[PDF 样例](信息论课程设计报告模板.pdf)。
+
+## 相关课程
+
+[信息论与编码](../信息论与编码/README.md)和[信息论导论](../信息论导论/README.md)各有独立目录。
+
+## 下载
+
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/信息论)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

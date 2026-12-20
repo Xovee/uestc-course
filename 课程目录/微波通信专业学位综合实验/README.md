@@ -1,7 +1,19 @@
 # 微波通信专业学位综合实验
 
-研究生电子信息等类别类专硕的实验课（专硕可算作实践教学环节学分，学硕可作为其他选修课选修）
+面向电子信息等类别专业学位研究生的实验课。按原课程记录，专硕可计入实践教学环节，学硕可作为其他选修课修读。学分认定请核对本人所在年级的培养方案。
+
+## 课程资料
+
+2018 年春季的作业按[时域微波通信](作业/2018年春-时域微波通信作业-有答案.docx)和[频域微波通信](作业/2018年春-频域微波通信作业-有答案.docx)分开保存，均附答案。
+
+2014 年秋季按次数归档，从[第一次作业](作业/2014年秋-第1次作业-有答案.doc)到[第八次作业](作业/2014年秋-第8次作业-有答案.doc)均有答案。
+
+[作业目录](作业/README.md)
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/微波通信专业学位综合实验)<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/微波通信专业学位综合实验)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

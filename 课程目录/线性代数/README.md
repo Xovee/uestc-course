@@ -1,8 +1,26 @@
 # 线性代数
 
-线性代数是数学学院面向全校理工科和部分文科专业大一新生开设的必修课程。
+数学学院面向全校理工科和部分文科专业大一学生开设的必修课。
+
+## 课程资料
+
+何军华老师的四份学工部讲座按主题排列，可直接按章节复习。
+
+1. [矩阵与行列式](复习资料/学工部讲座_1_矩阵与行列式.pdf)
+2. [向量组的线性相关性](复习资料/学工部讲座_2_向量组的线性相关性.pdf)
+3. [线性方程组解的结构](复习资料/学工部讲座_3_线性方程组解的结构.pdf)
+4. [特征值与二次型](复习资料/学工部讲座_4_特征值与二次型_2015.pdf)
+
+另有[第一、二章合讲资料](复习资料/线性代数讲座一二章（何军华）.pdf)。
+
+[复习资料目录](复习资料/README.md)
+
+另见[线性代数与空间解析几何](../线性代数与空间解析几何/README.md)的期末试卷。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/线性代数)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/线性代数)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

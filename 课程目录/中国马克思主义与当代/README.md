@@ -1,8 +1,20 @@
 # 中国马克思主义与当代
 
-马克思主义学院开课的博士生课程。
+马克思主义学院开设的博士生课程。
+
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [复习资料](复习资料/README.md) | [2022 年春季复习题](复习资料/2022年春-期末考试-复习题.md)共五道，文末标出了当次考试涉及的题号。[2021 年秋季复习题](复习资料/2021年秋-期末考试-复习题.md)共八道，两份都涉及战略机遇期、科技创新和双碳目标。 |
+| [教材](教材/README.md) | 目录列出高等教育出版社《中国马克思主义与当代》2021 年版的书目信息及借阅提示。 |
+
+另见[中国特色社会主义理论与实践](../中国特色社会主义理论与实践/README.md)的知识点整理和复习资料。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/中国马克思主义与当代)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/中国马克思主义与当代)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

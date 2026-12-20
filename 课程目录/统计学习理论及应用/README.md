@@ -1,10 +1,24 @@
 # 统计学习理论及应用
 
-开课时间|任课教师|等级
-:---|:---|:---
-Fall 2021|文泉|博士资格课程必修课
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2021 年秋季期末考试回忆](历年试题/2021年秋-期末考试-回忆-无答案.txt)记录了当次开卷考试的题型。概述和名词解释占比较大，计算题涉及 K 近邻和最大似然估计，未附答案。 |
+| [作业](作业/README.md) | 可按学期查找[2021 年秋季作业](作业/2021年秋-课后作业.pdf)和[2020 年秋季作业](作业/2020年秋-课后作业.pdf)。 |
+
+相近课程另见[统计机器学习](../统计机器学习/README.md)。
+
+## 开课历史
+
+| 开课时间 | 任课教师 | 课程性质 |
+| --- | --- | --- |
+| 2021 年秋季 | 文泉 | 博士资格课程必修课 |
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/统计学习理论及应用)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/统计学习理论及应用)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

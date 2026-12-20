@@ -1,8 +1,22 @@
 # 机械制图
 
-机械制图是机电学院开设的课程，供机械专业和学有余力的工科专业选修。
+机电学院面向机械专业开设的制图课程，其他工科专业学生也可按培养方案选修。
+
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2016 年秋季期中试卷](历年试题/2016年秋-期中考试-有答案.ppt)附答案。 |
+| [复习资料](复习资料/README.md) | [2016 年秋季机类复习资料](复习资料/2016秋-机类复习.ppt)，可配合同学期的期中卷使用。 |
+
+## 相关课程
+
+低年级工科选修课[工程制图](../工程制图/README.md)的 CAD 学时有所不同。另有[现代工程设计制图](../现代工程设计制图/README.md)的期末试卷。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/机械制图)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/机械制图)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

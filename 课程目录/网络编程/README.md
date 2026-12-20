@@ -1,14 +1,34 @@
 # 网络编程
 
-本课程为信息与软件工程学院所开设的研究生专业选修课，主要讲授的内容包括：OSI/RM 参考模型与 TCP/IP 参考模型的基本原理、对比客户/服务器基本原理、套接字基础、并发服务器编程技术、套接口选项与 ioctl 操作、I/O 复用：select 和 poll 函数、非阻塞 I/O 、信号驱动 I/O 、基本名字与地址转换、高级 UDP 套接字编程、原始套接字、数据链路访问、守护进程、创建和配置。
+信息与软件工程学院的研究生专业选修课，介绍 OSI/RM 与 TCP/IP 参考模型、客户机与服务器的交互方式及套接字编程。
+
+## 课程资料
+
+[2018 年秋季课后作业](作业/2018年秋-课后作业.png)以图片保存，一张图中列有四次小作业和一次大作业的题目。
+
+[作业目录](作业/README.md)
+
+<details>
+<summary>课程知识点</summary>
+
+并发服务器编程、套接字选项和 ioctl 操作、select 与 poll 实现的 I/O 复用、非阻塞 I/O、信号驱动 I/O、名字与地址转换、高级 UDP 套接字编程、原始套接字、数据链路访问，以及守护进程的创建与配置。
+
+</details>
+
+## 相关课程
+
+[计算机网络编程](../计算机网络编程/README.md)另有期中练习和期末试卷。
 
 ## 开课历史
 
-老师名|开课学院|开课年份|
----|---|---
-任立勇|信息与软件工程学院|2017-2018
+| 开课时间 | 开课学院 | 任课教师 |
+| --- | --- | --- |
+| 2017–2018 | 信息与软件工程学院 | 任立勇 |
 
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/网络编程)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/网络编程)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

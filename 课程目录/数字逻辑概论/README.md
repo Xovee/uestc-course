@@ -1,11 +1,20 @@
 # 数字逻辑概论
 
-## 相似课程
+## 课程资料
 
-- 数字逻辑
-- 数字逻辑概论
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2024 年期中试卷](历年试题/数字逻辑概论-2024年-期中考试-无答案.pdf)未附答案。 |
+| [复习资料](复习资料/README.md) | 计算机学院的[第二章课堂讲解](复习资料/第二章课堂讲解.zip)和[提升练习](复习资料/提升练习（复习参考难度）.zip)，后者可用来了解练习难度。 |
+
+## 相关课程
+
+[数字逻辑](../数字逻辑/README.md)另有中英文试卷和电工版试题。分章作业可查[数字电路](../数字电路/README.md)。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数字逻辑概论)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/数字逻辑概论)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

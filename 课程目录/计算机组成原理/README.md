@@ -1,12 +1,27 @@
 # 计算机组成原理
 
-## 实验&代码参考
+本目录包括《计算机组成原理》和《计算机组成原理与结构》的材料。不同资料的章节编号不完全一致，建议按章节名称找题。
 
-资源主题|资源简介|相关链接
----|---|---
-课程实验|8 位算术 / 逻辑运算器 ALU 实验和存储器读写控制实验|[Lolipop的实验报告](https://github.com/LolipopJ/coursework-repo/blob/master/pdf-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86%E4%B8%8E%E7%BB%93%E6%9E%84/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86%E4%B8%8E%E7%BB%93%E6%9E%84%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A.pdf)
+## 课程资料
+
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | 2024 年春季《计算机组成原理与结构》期末 A 卷分为[试题](历年试题/2024年春-期末考试-A卷-无答案.pdf)和[答案](历年试题/2024年春-期末考试-A卷-仅答案.pdf)。**原目录注明答案有部分错误。** 另有[带答案的样题](历年试题/时间不明-样题-有答案.doc)，时间未注明。 |
+| [复习资料](复习资料/README.md) | 黄俊老师的[半期复习](复习资料/计算机组成原理半期复习%281-3章%29.ppt)覆盖前三章，另有[2019 年期末复习](复习资料/计算机组成原理复习期末（2019）.ppt)。存储系统可对照[第七章存储器分层体系结构](复习资料/第7章%20存储器分层体系结构%20复习要点.docx)和[第四章存储子系统](复习资料/第4章-存储子系统.doc)。 |
+| [作业](作业/README.md) | 廖建明老师的[2024 年秋季随堂测试目录](作业/计算机组成原理-2024年秋-随堂测试)包含课堂练习和作业答案。 |
+
+## 实验与代码参考
+
+[Lolipop 的课程实验报告](https://github.com/LolipopJ/uestc-coursework-repo/blob/master/pdf-%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86%E4%B8%8E%E7%BB%93%E6%9E%84/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86%E4%B8%8E%E7%BB%93%E6%9E%84%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A.pdf)包含 8 位算术逻辑运算器（ALU）实验和存储器读写控制实验。
+
+## 相关课程
+
+另见[计算机系统结构](../计算机系统结构/README.md)和[高级计算机结构](../高级计算机结构/README.md)。
 
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/计算机组成原理)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/计算机组成原理)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

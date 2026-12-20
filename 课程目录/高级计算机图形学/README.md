@@ -1,8 +1,21 @@
 # 高级计算机图形学
 
-计院本科课程。
+计算机学院的本科课程。
+
+## 课程资料
+
+按题型复习可用[2025 年问答题解答](复习资料/高级计算机图形学-问答题解答-2025年.docx)和[102 道判断题题库](复习资料/高级计算机图形学-判断题题库102题.docx)。前者是个人整理，包含当年问答题，星号表示整理者认为考查频率较低的内容。判断题按章排列，附答案及部分解析。
+
+另有[2025 年期末复习课件](复习资料/高级计算机图形学-期末复习-2025年.pptx)。
+
+[复习资料目录](复习资料/README.md)
+
+另见[计算机图形学](../计算机图形学/README.md)的期末回忆和作业答案。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/高级计算机图形学)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/高级计算机图形学)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

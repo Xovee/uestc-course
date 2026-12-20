@@ -1,8 +1,19 @@
 # 操作系统原理及其应用
 
-还有很多操作系统相关课程，请搜索课程目录。
+## 课程资料
+
+同一组期末复习练习题分为[题目版](复习资料/操作系统期末复习练习题.ppt)和[含答案版](复习资料/操作系统期末复习练习题（含答案）.ppt)，可先做题再核对。
+
+[复习资料目录](复习资料/README.md)
+
+## 相关课程
+
+信软学院的课程资料见[操作系统原理与实践](../操作系统原理与实践/README.md)及其旧课名[操作系统基础](../操作系统基础/README.md)。其他历年卷可查[计算机操作系统](../计算机操作系统/README.md)。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/操作系统原理及其应用)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/操作系统原理及其应用)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

@@ -1,13 +1,21 @@
 # 应用随机过程
 
-课程介绍。
+## 课程资料
 
-## 仓库内类似课程
+| 分类 | 内容 |
+| --- | --- |
+| [历年试题](历年试题/README.md) | [2023 年期末卷](历年试题/2023年-期末考试-无答案.pdf)无答案，[2022 年期末卷](历年试题/2022年-期末考试-大题有答案.pdf)附大题答案。2014 年春季 B 卷和秋季卷也有答案。 |
+| [复习资料](复习资料/README.md) | 可先看马乐整理的[知识重点](复习资料/知识重点.docx)，再查[习题](复习资料/习题)和[复习题](复习资料/复习题)。目录中的考试范围未标注学期。 |
+| [作业](作业/README.md) | [课堂练习题](作业/课堂练习题)。 |
 
-- 随机过程与排队论
-- 随机过程
+## 相关课程
+
+[随机过程](../随机过程/README.md)和[随机过程与排队论](../随机过程与排队论/README.md)另有独立的试题与复习资料。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/应用随机过程)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/应用随机过程)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

@@ -1,12 +1,23 @@
 # 生理学
 
+## 课程资料
+
+金贞兰老师的[生理学复习总结](复习资料/生理学复习总结.ppt)涵盖心脏泵血、感觉、姿势与运动调节、肌肉收缩、学习与记忆、语言等主题。
+
+课件开头列有当时的考核方式和题型，但未注明学期。复习范围请对照本班课件。
+
+[复习资料目录](复习资料/README.md)
+
 ## 开课历史
 
-| 老师名 | 开课学院           | 开课年份 |
-| ------ | ------------------ | -------- |
-| 金贞兰 | 生命科学与技术学院 | 不详     |
+| 开课时间 | 开课学院 | 任课教师 |
+| --- | --- | --- |
+| 未注明 | 生命科学与技术学院 | 金贞兰 |
 
 ## 下载
 
-[点击该链接，下载本文件夹所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/生理学)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/生理学)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

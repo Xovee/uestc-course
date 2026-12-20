@@ -1,9 +1,22 @@
 # 现代工程设计制图
 
-现代工程设计制图
+## 课程资料
+
+收录三份制图期末卷，均附答案。
+
+- 2014 年　[A 卷](历年试题/2014-制图期末考试A卷-有答案)。
+- 2013 年　[A 卷](历年试题/2013-制图期末考试A卷-有答案)和[B 卷](历年试题/2013-制图期末考试B卷-有答案)。
+
+[历年试题目录](历年试题/README.md)
+
+## 相关课程
+
+相近课程还有[工程制图](../工程制图/README.md)和[机械制图](../机械制图/README.md)，使用前请核对课程名称。
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/现代工程设计制图)
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/现代工程设计制图)
 
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。

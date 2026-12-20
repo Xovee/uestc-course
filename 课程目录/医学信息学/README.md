@@ -1,8 +1,17 @@
 # 医学信息学
 
-医学信息学是生命学院面向生物医学工程专业开设的必修课程。
+生命科学与技术学院面向生物医学工程专业开设的必修课。
+
+## 课程资料
+
+[2018 年秋季课后作业及答案](作业/2018年秋-课后作业-有答案.pptx)以课件形式保存，开头列出当学期的考核安排，第一份作业涉及医学图像信息的编码处理。
+
+[作业目录](作业/README.md)
 
 ## 下载
 
-[点击链接，下载文件夹内所有内容](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/医学信息学)
-<br><h1>资源贡献</h1><br>希望大家能多多贡献资源，促进仓库良性发展，帮助更多的同学考个好成绩！仓库地址：[https://github.com/Xovee/uestc-course](https://github.com/Xovee/uestc-course)<br><br>国内访问GitHub不太稳定，有时候需要特殊手段。有问题可以邮件联系我：`xovee at uestc.edu.cn` 
+[下载本课程全部资料](https://xovee.github.io/gitzip/?https://github.com/Xovee/uestc-course/tree/main/课程目录/医学信息学)
+
+## 资源贡献
+
+欢迎补充资料或报告问题，方法见[贡献指南](../../assets/贡献指南.md)。联系邮箱：`xovee at uestc.edu.cn`。
